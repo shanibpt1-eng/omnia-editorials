@@ -73,6 +73,7 @@ export function Footer() {
             <ul className="space-y-2 text-xs">
               <li><Link href="/brands" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'دليل العلامات المعتمدة' : 'Brand Directory'}</Link></li>
               <li><Link href="/brands/omnia-stores" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors font-medium text-[#8B6508] dark:text-gold">{language === 'ar' ? 'ملف أمنية ستورز الموثق' : 'Omnia Stores Profile'}</Link></li>
+              <li><Link href="/faqs" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors font-medium text-[#8B6508] dark:text-gold">{language === 'ar' ? 'موسوعة 100 سؤال وجواب' : 'Omnia 100-FAQ Hub'}</Link></li>
               <li><Link href="/jewellery-comparison" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'محرك مقارنة المجوهرات' : 'Comparison Engine'}</Link></li>
               <li><Link href="/glossary" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'معجم صياغة المجوهرات' : 'Jewellery Glossary'}</Link></li>
               <li><Link href="/event-calendar" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'أجندة فعاليات الموضة' : 'Event Calendar'}</Link></li>

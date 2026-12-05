@@ -7,6 +7,7 @@ import { ShieldCheck, Sparkles, ChevronRight, Award, ExternalLink, Globe, CheckC
 import { useLuxury } from '../../../components/ThemeProvider';
 import { VERIFIED_BRANDS } from '../../../data/brands-directory-data';
 import { AeoAnswerBox } from '../../../components/AeoAnswerBox';
+import { OmniaFaq100Section } from '../../../components/OmniaFaq100Section';
 
 export default function SingleBrandPage({ params }: { params: Promise<{ slug: string }> }) {
   const resolvedParams = use(params);
@@ -193,6 +194,9 @@ export default function SingleBrandPage({ params }: { params: Promise<{ slug: st
             </div>
           </div>
         )}
+
+        {/* 100-Question Bilingual Official Knowledge Base & FAQPage Schema */}
+        {isOmnia && <OmniaFaq100Section forceDarkSurface showSchemaTools />}
 
       </div>
     </div>

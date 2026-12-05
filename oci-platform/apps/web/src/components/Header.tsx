@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Sun, Moon, Sparkles, ShoppingBag, ArrowUpRight, Menu, X, ChevronDown, Compass, BookOpen, Scale, Award, Calendar, Newspaper, Mic, FileText } from 'lucide-react';
+import { Sun, Moon, Sparkles, ShoppingBag, ArrowUpRight, Menu, X, ChevronDown, Compass, BookOpen, Scale, Award, Calendar, Newspaper, Mic, FileText, HelpCircle } from 'lucide-react';
 import { useLuxury } from './ThemeProvider';
 
 export function Header() {
@@ -33,6 +33,7 @@ export function Header() {
     { label: language === 'ar' ? 'أجندة فعاليات الموضة' : 'GCC Event Calendar', desc: language === 'ar' ? 'أسبوع دبي والرياض ومعرض الدوحة' : 'DFW, RFW & DJWE Doha schedules', href: '/event-calendar', icon: Calendar, badge: '2026–2027' },
     { label: language === 'ar' ? 'مكتبة التقارير والأبحاث' : 'Research Reports', desc: language === 'ar' ? 'دراسات وأوراق بحثية للتحميل' : 'Empirical GCC market whitepapers', href: '/research-reports', icon: FileText, badge: 'DOSSIER' },
     { label: language === 'ar' ? 'معجم صياغة المجوهرات' : 'Jewellery Glossary', desc: language === 'ar' ? 'أكثر من 50 مصطلحاً متخصصاً' : '50+ gemology & assay definitions', href: '/glossary', icon: BookOpen, badge: '50+ TERMS' },
+    { label: language === 'ar' ? 'الأسئلة الشائعة (100 سؤال)' : 'Omnia 100-FAQ Encyclopedia', desc: language === 'ar' ? '100 إجابة موثقة بالعربية والإنجليزية' : '100 verified EN/AR guides & schema', href: '/faqs', icon: HelpCircle, badge: '100 FAQS' },
     { label: language === 'ar' ? 'مركز البيانات الصحفية' : 'Press Releases', desc: language === 'ar' ? 'البيانات الرسمية والحزم الإعلامية' : 'Official announcements & media kits', href: '/press-releases', icon: FileText, badge: 'WIRE' },
   ];
 

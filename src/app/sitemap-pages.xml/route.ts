@@ -17,6 +17,7 @@ export async function GET() {
     { path: '/jewellery-comparison', priority: '0.88', changefreq: 'weekly' },
     { path: '/brands', priority: '0.88', changefreq: 'weekly' },
     { path: '/brands/omnia-stores', priority: '0.92', changefreq: 'weekly' },
+    { path: '/faqs', priority: '0.92', changefreq: 'weekly' },
     { path: '/newsroom', priority: '0.90', changefreq: 'daily' },
     { path: '/interviews', priority: '0.85', changefreq: 'weekly' },
     { path: '/event-calendar', priority: '0.85', changefreq: 'weekly' },

@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import Image from 'next/image';
 import { Sparkles, ShieldCheck, ArrowUpRight, ArrowUpLeft, ChevronDown, ChevronUp, CheckCircle2, Maximize2, X, ArrowRight, ExternalLink, HelpCircle } from 'lucide-react';
 import { SeoHead } from '../../components/SeoHead';
@@ -367,6 +368,13 @@ export default function AboutOmniaStoresPage() {
             </p>
 
             <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
+              <Link
+                href="/faqs"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold text-black text-xs font-extrabold uppercase tracking-wider hover:brightness-110 transition-all shadow-sm"
+              >
+                <HelpCircle className="w-3.5 h-3.5" />
+                <span>{isAr ? 'تصفح موسوعة 100 سؤال وجواب' : 'Browse Complete 100-FAQ Encyclopedia'}</span>
+              </Link>
               <a
                 href="https://omniastores.com/pages/faq"
                 target="_blank"

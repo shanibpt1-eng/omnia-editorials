@@ -196,8 +196,11 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
               <p className="text-sm text-neutral-600 font-serif leading-relaxed">
                 {isAr ? channel.leadStory.dekAr : channel.leadStory.dekEn}
               </p>
+              <p className="text-xs sm:text-sm text-neutral-700 font-serif leading-relaxed line-clamp-2">
+                {isAr ? channel.leadStory.bodyAr[0] : channel.leadStory.bodyEn[0]}
+              </p>
               <p className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 pt-1">
-                {channel.leadStory.author}
+                {channel.leadStory.author} • <span className="text-[#111111] font-bold underline">{isAr ? 'اقرأ المقال كاملاً' : 'READ FULL FEATURE →'}</span>
               </p>
             </div>
           </article>
@@ -571,24 +574,46 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
               />
             </div>
 
-            <div className="space-y-3 font-serif text-sm sm:text-base text-neutral-800 leading-relaxed">
-              <p className="italic text-neutral-700">
+            <div className="space-y-4 font-serif text-sm sm:text-base text-neutral-800 leading-relaxed">
+              <p className="italic text-neutral-700 border-b border-neutral-200 pb-3">
                 {isAr ? activeArticle.dekAr : activeArticle.dekEn}
               </p>
               {(isAr ? activeArticle.bodyAr : activeArticle.bodyEn).map((para, idx) => (
-                <p key={idx}>{para}</p>
+                <p
+                  key={idx}
+                  className={
+                    idx === 0 && !isAr
+                      ? 'first-letter:text-4xl first-letter:font-serif first-letter:font-bold first-letter:float-left first-letter:mr-2 first-letter:leading-none'
+                      : ''
+                  }
+                >
+                  {para}
+                </p>
               ))}
             </div>
 
             <div className="pt-4 border-t border-neutral-200 flex flex-wrap items-center justify-between gap-3">
-              <Link
-                href={activeArticle.internalHref}
-                onClick={() => setActiveArticle(null)}
-                className="text-xs font-mono font-bold text-[#111111] hover:underline flex items-center gap-1"
-              >
-                <BookOpen className="w-3.5 h-3.5" />
-                <span>{isAr ? 'استعراض الدليل الكامل' : 'Read Related Hub'}</span>
-              </Link>
+              <div className="flex items-center gap-4">
+                <Link
+                  href={activeArticle.internalHref}
+                  onClick={() => setActiveArticle(null)}
+                  className="text-xs font-mono font-bold text-[#111111] hover:underline flex items-center gap-1"
+                >
+                  <BookOpen className="w-3.5 h-3.5" />
+                  <span>{isAr ? 'الدليل الكامل' : 'Read Related Hub'}</span>
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const idx = allArticles.findIndex((a) => a.id === activeArticle.id);
+                    const next = allArticles[(idx + 1) % allArticles.length];
+                    if (next) setActiveArticle(next);
+                  }}
+                  className="text-xs font-mono font-bold text-[#8B6508] hover:underline"
+                >
+                  {isAr ? 'المقال التالي ←' : 'Next Story →'}
+                </button>
+              </div>
               <a
                 href={channel.omniaAdSlot.campaignUrl}
                 target="_blank"

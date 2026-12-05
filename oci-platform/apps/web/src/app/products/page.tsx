@@ -39,9 +39,9 @@ const STUDIO_FILTERS: { id: StudioFilterGroup; labelEn: string; labelAr: string 
 
 function classifyStudioItem(item: MagazineShoppingItem): StudioFilterGroup {
   const hay = `${item.id} ${item.badgeEn} ${item.nameEn} ${item.url}`.toLowerCase();
-  if (/(ring|paraiba|cocktail|ruby-oval|cushion|coral|national-day)/.test(hay)) return 'rings';
-  if (/(bridal|parasol|camellia|vintage-car|marquise-suite|parure|quill|veil|velvet)/.test(hay)) return 'bridal';
-  if (/(choker|collar|pearl-lattice|bow|parisian|holiday)/.test(hay)) return 'chokers';
+  if (/(ring|paraiba|cocktail|ruby-oval|cushion|coral|national-day|eternity)/.test(hay)) return 'rings';
+  if (/(bridal|parasol|camellia|vintage-car|marquise-suite|parure|quill|veil|velvet|chevron|fringe|kunzite|multicolor)/.test(hay)) return 'bridal';
+  if (/(choker|collar|pearl-lattice|bow|parisian|holiday|omega|lariat|triple-emerald)/.test(hay)) return 'chokers';
   return 'gold-studio';
 }
 

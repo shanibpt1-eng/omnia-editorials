@@ -460,6 +460,43 @@ export function Header() {
             </a>
           </div>
         )}
+
+        {/* 3. BAZAAR-STYLE EDITORIAL VERTICALS BAR (SHOPPING | BEAUTY | FASHION | CELEBRITY | CULTURE | WEDDING) */}
+        <div className="border-t border-neutral-200/80 dark:border-white/[0.08] bg-[#FAF8F4]/95 dark:bg-[#07090E]/95">
+          <div className="max-w-7xl 2xl:max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 py-1.5 flex items-center justify-between gap-3 overflow-x-auto scrollbar-none">
+            <div className="flex items-center gap-1.5 sm:gap-4 text-[10px] sm:text-[11px] font-mono uppercase tracking-[0.18em] shrink-0">
+              {[
+                { href: '/shopping', en: 'Shopping', ar: 'التسوق' },
+                { href: '/beauty', en: 'Beauty', ar: 'الجمال' },
+                { href: '/fashion', en: 'Fashion', ar: 'الأزياء' },
+                { href: '/celebrity', en: 'Celebrity', ar: 'المشاهير' },
+                { href: '/culture', en: 'Culture', ar: 'الثقافة' },
+                { href: '/wedding', en: 'Wedding', ar: 'الزفاف' },
+              ].map((ch) => {
+                const isActive = pathname === ch.href;
+                return (
+                  <Link
+                    key={ch.href}
+                    href={ch.href}
+                    className={`px-2.5 py-1 rounded-full transition-colors whitespace-nowrap ${
+                      isActive
+                        ? 'bg-[#111318] dark:bg-gold text-white dark:text-black font-extrabold'
+                        : 'text-neutral-700 dark:text-neutral-300 hover:text-[#8B6508] dark:hover:text-gold font-semibold'
+                    }`}
+                  >
+                    {language === 'ar' ? ch.ar : ch.en}
+                  </Link>
+                );
+              })}
+            </div>
+            <Link
+              href="/faqs"
+              className="hidden md:inline-flex items-center gap-1 text-[10px] font-mono uppercase tracking-widest text-[#8B6508] dark:text-gold font-bold hover:underline shrink-0"
+            >
+              <span>{language === 'ar' ? 'موسوعة 100 سؤال' : 'Omnia 100-FAQ Hub →'}</span>
+            </Link>
+          </div>
+        </div>
       </div>
     </header>
   );

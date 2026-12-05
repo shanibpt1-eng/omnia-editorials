@@ -91,6 +91,12 @@ export function Footer() {
               <li><Link href="/trending" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{t.navTrending}</Link></li>
               <li><Link href="/editorials" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{t.navEditorials}</Link></li>
               <li><Link href="/products" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{t.navProducts}</Link></li>
+              <li><Link href="/shopping" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'التسوق الفاخر' : 'Shopping Edit'}</Link></li>
+              <li><Link href="/beauty" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'الجمال والعناية' : 'Beauty & Glow'}</Link></li>
+              <li><Link href="/fashion" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'الأزياء والمدارج' : 'Fashion'}</Link></li>
+              <li><Link href="/celebrity" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'إطلالات المشاهير' : 'Celebrity'}</Link></li>
+              <li><Link href="/culture" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'الثقافة والتراث' : 'Culture'}</Link></li>
+              <li><Link href="/wedding" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{language === 'ar' ? 'العروس والزفاف' : 'Wedding'}</Link></li>
               <li><Link href="/about" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors">{t.navAbout}</Link></li>
               <li><Link href="/admin/seo" className="hover:text-[#B8860B] dark:hover:text-gold transition-colors font-mono text-[11px] text-neutral-500">SEO Audit & Admin</Link></li>
             </ul>

@@ -110,10 +110,10 @@ export const metadata: Metadata = {
     siteName: 'The Vogue News',
     images: [
       {
-        url: '/press/golden-luxe-middle-east-cover-oct2026.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'The Vogue News — Independent GCC Luxury Journal',
+        url: '/og-cover.jpg?v=2',
+        width: 576,
+        height: 1024,
+        alt: 'The Vogue News — Omnia Stores Diamond Bow Collar Couture Cover',
       },
     ],
     locale: 'en_AE',
@@ -125,7 +125,7 @@ export const metadata: Metadata = {
     description: 'The premier independent GCC luxury daily broadsheet and intelligence wire covering 925 silver assay and haute horlogerie.',
     site: '@thevoguenews',
     creator: '@thevoguenews',
-    images: ['/press/golden-luxe-middle-east-cover-oct2026.jpg'],
+    images: ['/og-cover.jpg?v=2'],
   },
 };
 

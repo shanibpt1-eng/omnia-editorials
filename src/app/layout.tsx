@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { ThemeProvider } from '../components/ThemeProvider';
+import { StoreProvider } from '@/lib/store/context';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
 import { VipConciergeModal } from '../components/VipConciergeModal';
@@ -141,7 +142,7 @@ export default function RootLayout({
           <div className="flex flex-col min-h-screen pb-14 sm:pb-0 w-full max-w-full overflow-x-hidden relative">
             <Header />
             <main className="flex-1 w-full max-w-full overflow-x-hidden">
-              {children}
+              <StoreProvider>{children}</StoreProvider>
             </main>
             <Footer />
             <VipConciergeModal />

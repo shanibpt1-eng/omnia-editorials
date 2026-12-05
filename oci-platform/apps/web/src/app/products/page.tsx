@@ -30,7 +30,7 @@ import { useLuxury } from '../../components/ThemeProvider';
 type StudioFilterGroup = 'all' | 'bridal' | 'rings' | 'gold-studio' | 'chokers';
 
 const STUDIO_FILTERS: { id: StudioFilterGroup; labelEn: string; labelAr: string }[] = [
-  { id: 'all', labelEn: 'All Studio Editions (24)', labelAr: 'كافة الإصدارات (24)' },
+  { id: 'all', labelEn: `All Studio Editions (${MAGAZINE_SHOPPING_EDIT.length})`, labelAr: `كافة الإصدارات (${MAGAZINE_SHOPPING_EDIT.length})` },
   { id: 'bridal', labelEn: 'Bridal & Lace Parures', labelAr: 'أطقم العرائس والدانتيل' },
   { id: 'rings', labelEn: 'Paraiba & Cocktail Rings', labelAr: 'خواتم الباريبا والكوكتيل' },
   { id: 'gold-studio', labelEn: '18K Gold & Rose Gold', labelAr: 'الذهب الأصفر والوردي' },
@@ -40,7 +40,7 @@ const STUDIO_FILTERS: { id: StudioFilterGroup; labelEn: string; labelAr: string 
 function classifyStudioItem(item: MagazineShoppingItem): StudioFilterGroup {
   const hay = `${item.id} ${item.badgeEn} ${item.nameEn} ${item.url}`.toLowerCase();
   if (/(ring|paraiba|cocktail|ruby-oval|cushion)/.test(hay)) return 'rings';
-  if (/(bridal|parasol|camellia|vintage-car|marquise-suite)/.test(hay)) return 'bridal';
+  if (/(bridal|parasol|camellia|vintage-car|marquise-suite|parure|quill|veil)/.test(hay)) return 'bridal';
   if (/(choker|collar|pearl-lattice|bow|parisian)/.test(hay)) return 'chokers';
   return 'gold-studio';
 }
@@ -164,7 +164,7 @@ export default function ProductsCataloguePage() {
 
             <div className="w-full overflow-hidden">
               <div className="flex items-stretch gap-4 w-max animate-ticker pause-hover px-4">
-                {[...MAGAZINE_SHOPPING_EDIT.slice(8, 22), ...MAGAZINE_SHOPPING_EDIT.slice(8, 22)].map((item, idx) => (
+                {[...MAGAZINE_SHOPPING_EDIT.slice(-15), ...MAGAZINE_SHOPPING_EDIT.slice(-15)].map((item, idx) => (
                   <button
                     key={`${item.id}-${idx}`}
                     type="button"

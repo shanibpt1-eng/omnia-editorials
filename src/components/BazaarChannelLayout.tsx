@@ -103,12 +103,12 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }}
       />
 
-      {/* 1. TOP SOFT-GRAY LEADERBOARD ADVERTISEMENT BAND (728x90 PROPORTION) */}
-      <div className="bg-[#F2F2F2] py-5 px-4">
-        <div className="max-w-[740px] mx-auto">
-          <div className="bazaar-red-band bg-[#EB1000] text-white px-5 py-3 flex items-center justify-between gap-4 shadow-xs">
+      {/* 1. TOP ATELIER LEADERBOARD ADVERTISEMENT BAND (HAUTE JOAILLERIE INSERT) */}
+      <div className="bg-[#F6F4EF] border-b border-[#E7E2D8] py-4 px-4">
+        <div className="max-w-[780px] mx-auto">
+          <div className="bazaar-dark-band bg-[#0B0C10] text-white border border-[#C9A84C]/55 px-5 py-3 flex items-center justify-between gap-4 shadow-[0_8px_28px_rgba(0,0,0,0.12)]">
             <div className="flex items-center gap-4 min-w-0">
-              <div className="relative w-14 h-12 shrink-0 bg-black overflow-hidden hidden sm:block">
+              <div className="relative w-14 h-12 shrink-0 bg-black overflow-hidden hidden sm:block border border-[#C9A84C]/40">
                 <Image
                   src={channel.topLeaderboardAd.image}
                   alt="Omnia Stores Advertisement"
@@ -118,10 +118,13 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                 />
               </div>
               <div className="min-w-0">
-                <p className="text-sm sm:text-base font-sans font-bold text-white leading-tight truncate">
+                <span className="text-[9px] font-mono uppercase tracking-[0.26em] text-[#D4AF37] block">
+                  {isAr ? 'دار أمنية ستورز • فضة 925 المعتمدة' : 'OMNIA STORES • HAUTE JOAILLERIE UAE'}
+                </span>
+                <p className="text-sm sm:text-[15px] font-serif text-white leading-tight truncate">
                   {isAr ? channel.topLeaderboardAd.headlineAr : channel.topLeaderboardAd.headlineEn}
                 </p>
-                <p className="text-[11px] font-sans text-white/95 truncate mt-0.5">
+                <p className="text-[11px] font-mono text-neutral-300 truncate mt-0.5">
                   {isAr ? channel.topLeaderboardAd.subAr : channel.topLeaderboardAd.subEn}
                 </p>
               </div>
@@ -132,25 +135,22 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                 href={channel.topLeaderboardAd.ctaUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-4 py-1.5 rounded-full border border-white text-white hover:bg-white hover:text-[#EB1000] text-xs font-sans font-bold transition-colors whitespace-nowrap"
+                className="px-4 py-1.5 rounded-full bg-[#D4AF37] hover:bg-[#F3E5AB] text-[#0B0C10] text-[11px] font-mono font-bold uppercase tracking-wider transition-colors whitespace-nowrap"
               >
-                {isAr ? 'اشترِ الآن' : 'Buy now'}
+                {isAr ? 'دخول البوتيك ↗' : 'Enter Vault →'}
               </a>
-              <span className="hidden md:inline-block text-sm font-serif font-bold tracking-[0.2em] uppercase">
-                OMNIA
-              </span>
             </div>
           </div>
         </div>
       </div>
 
-      {/* 3. SPLIT BLACK-FRAMED DIPTYCH HERO + OVERSIZED SERIF H1 ONLY (MIRRORS SCREENSHOT 1) */}
+      {/* 3. SPLIT MUSEUM-FRAMED DIPTYCH HERO + MONUMENTAL DIDOT H1 (MIRRORS SCREENSHOT 1 WITH HAUTE POLISH) */}
       <section className="max-w-[1160px] mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-          {/* Left 7 Cols: Black-Bordered Diptych Portrait Pair */}
+          {/* Left 7 Cols: Black Museum-Bordered Diptych Portrait Pair */}
           <div
             onClick={() => setActiveArticle(channel.leadStory)}
-            className="lg:col-span-7 bg-black p-2 sm:p-2.5 border-[3px] border-black cursor-pointer group"
+            className="lg:col-span-7 bg-[#0B0C10] p-2.5 sm:p-3 border border-[#C9A84C]/35 shadow-[0_28px_70px_-18px_rgba(0,0,0,0.32)] cursor-pointer group"
           >
             <div className="grid grid-cols-2 gap-2">
               <div className="relative aspect-[3/4.2] w-full overflow-hidden bg-neutral-900">
@@ -176,11 +176,18 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
             </div>
           </div>
 
-          {/* Right 5 Cols: Pure Clean Oversized Didot Display Headline */}
-          <div className="lg:col-span-5 flex items-center lg:ps-4">
-            <h1 className="text-[40px] sm:text-[48px] xl:text-[52px] font-serif font-normal leading-[1.08] tracking-[-0.015em] text-[#111111]">
+          {/* Right 5 Cols: Subtle Atelier Crest + Monumental Didot Display Headline */}
+          <div className="lg:col-span-5 flex flex-col justify-center lg:ps-4 space-y-5">
+            <span className="text-[10px] font-mono uppercase tracking-[0.28em] text-[#8B6508] block">
+              {isAr ? feature.splitHero.kickerAr : feature.splitHero.kickerEn}
+            </span>
+            <h1 className="text-[40px] sm:text-[48px] xl:text-[54px] font-serif font-normal leading-[1.06] tracking-[-0.015em] text-[#111111]">
               {isAr ? feature.splitHero.displayTitleAr : feature.splitHero.displayTitleEn}
             </h1>
+            <div className="w-14 h-[1px] bg-[#C9A84C]" />
+            <p className="text-[11px] font-mono uppercase tracking-[0.2em] text-neutral-500">
+              {isAr ? feature.splitHero.bylineAr : feature.splitHero.bylineEn}
+            </p>
           </div>
         </div>
       </section>
@@ -198,7 +205,7 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                 <React.Fragment key={entry.number}>
                   {/* Mid-Stream Feature Collage & 4-Card Strip (Mirrors Screenshot 2) right after #1 */}
                   {idx === 1 && (
-                    <div className="space-y-6 pb-4">
+                    <div className="bg-[#FAF8F4] border-y border-[#E6E0D3] px-4 sm:px-6 py-10 space-y-6">
                       <div className="relative aspect-[16/7.5] w-full overflow-hidden bg-neutral-100">
                         <Image
                           src={feature.collageShowcase.bannerImage}
@@ -248,11 +255,11 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                   {/* Entry Render: Lookbook Card Variant (Screenshot 3: Lily Collins) OR Side-by-Side (Screenshot 4: Princess Beatrice) */}
                   <article
                     id={`entry-${channelId}-${entry.number}`}
-                    className="scroll-mt-24"
+                    className={`scroll-mt-24 ${idx > 1 ? 'border-t border-[#EAE6DD] pt-14' : ''}`}
                   >
                     {entry.layoutVariant === 'lookbook-card' ? (
                       <div className="space-y-4">
-                        <span className="text-[34px] font-serif font-normal text-[#111111] block leading-none">
+                        <span className="text-[36px] font-serif font-normal text-[#111111] block leading-none">
                           {entry.number}
                         </span>
                         <h3 className="text-[26px] font-serif font-normal text-[#111111] leading-tight">
@@ -260,22 +267,22 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                         </h3>
 
                         {/* Framed Social Lookbook Card mirroring Screenshot 3 */}
-                        <div className="max-w-[460px] border border-[#DBDBDB] bg-white">
-                          <div className="px-3.5 py-2.5 flex items-center justify-between border-b border-[#EFEFEF]">
+                        <div className="max-w-[460px] border border-[#D8D2C5] bg-white shadow-[0_14px_38px_-14px_rgba(0,0,0,0.14)]">
+                          <div className="px-3.5 py-2.5 flex items-center justify-between border-b border-[#EFECE4] bg-[#FAF9F6]">
                             <div className="flex items-center gap-2.5 min-w-0">
-                              <span className="w-7 h-7 rounded-full bg-[#111111] text-white text-[10px] font-serif font-bold flex items-center justify-center shrink-0">
+                              <span className="w-7 h-7 rounded-full bg-[#0B0C10] text-[#D4AF37] ring-1 ring-[#C9A84C] text-[10px] font-serif font-bold flex items-center justify-center shrink-0">
                                 O
                               </span>
-                              <span className="text-xs font-sans font-semibold text-[#262626] truncate">
+                              <span className="text-xs font-sans font-semibold text-[#111111] truncate">
                                 {entry.handleBadge || 'omnia.archive'}
                               </span>
                             </div>
                             <button
                               type="button"
                               onClick={() => openArticleById(channel.leadStory.id)}
-                              className="px-3 py-1 bg-[#0095F6] hover:bg-[#1877F2] text-white text-[11px] font-sans font-semibold rounded-[4px] shrink-0 transition-colors"
+                              className="px-3 py-1 bg-[#111111] hover:bg-[#8B6508] text-white text-[10px] font-mono uppercase tracking-wider shrink-0 transition-colors"
                             >
-                              {isAr ? 'عرض الملف' : 'View profile'}
+                              {isAr ? 'عرض الأرشيف' : 'View archive'}
                             </button>
                           </div>
 
@@ -361,28 +368,32 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
             })}
           </div>
 
-          {/* RIGHT COLUMN: PURE STICKY 300x600 VERTICAL SKYSCRAPER ADVERTISEMENT ONLY (MIRRORS SCREENSHOTS 2, 3, 4) */}
+          {/* RIGHT COLUMN: PURE STICKY 300x600 HAUTE JOAILLERIE SKYSCRAPER ADVERTISEMENT */}
           <aside className="w-full lg:w-[300px] shrink-0 lg:sticky lg:top-28">
             <div className="space-y-1.5">
               <p className="text-[9px] font-mono uppercase tracking-[0.22em] text-neutral-400 text-center">
                 {isAr ? feature.skyscraperAd.eyebrowAr : feature.skyscraperAd.eyebrowEn}
               </p>
 
-              <div className="bazaar-red-band bg-[#EB1000] text-white overflow-hidden shadow-md flex flex-col justify-between min-h-[580px]">
-                <div className="px-6 pt-8 pb-6 text-center space-y-4">
-                  <div className="flex items-center justify-center">
-                    <span className="text-base font-serif font-bold tracking-[0.22em] uppercase">
+              <div className="bazaar-dark-band bg-gradient-to-b from-[#0A0B0F] via-[#13110E] to-[#08090C] text-white border border-[#D4AF37]/50 overflow-hidden shadow-[0_24px_60px_rgba(0,0,0,0.22)] flex flex-col justify-between min-h-[590px]">
+                <div className="m-2 border border-[#D4AF37]/20 px-5 pt-7 pb-6 text-center space-y-4">
+                  <div className="flex flex-col items-center gap-1.5">
+                    <Crown className="w-4 h-4 text-[#D4AF37]" />
+                    <span className="text-sm font-serif font-bold tracking-[0.26em] uppercase text-[#E6C770]">
                       OMNIA STORES
+                    </span>
+                    <span className="text-[9px] font-mono uppercase tracking-[0.22em] text-neutral-400">
+                      {isAr ? 'فضة إسترلينية 925 معتمدة' : 'DCL ASSAY • 925 STERLING SILVER'}
                     </span>
                   </div>
 
-                  <h3 className="text-[28px] font-sans font-bold leading-[1.15] text-white">
+                  <h3 className="text-[26px] font-serif font-normal leading-[1.15] text-white">
                     {isAr
                       ? feature.skyscraperAd.headlineAr
                       : feature.skyscraperAd.headlineEn}
                   </h3>
 
-                  <p className="text-xs font-sans text-white/90 leading-relaxed">
+                  <p className="text-xs font-serif text-neutral-300 leading-relaxed">
                     {isAr ? feature.skyscraperAd.subAr : feature.skyscraperAd.subEn}
                   </p>
 
@@ -391,17 +402,17 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                       href={feature.skyscraperAd.ctaUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-7 py-2 rounded-full border border-white text-white hover:bg-white hover:text-[#EB1000] text-xs font-sans font-bold transition-colors"
+                      className="w-full py-2.5 rounded-full bg-[#D4AF37] hover:bg-[#F3E5AB] text-[#0A0B0F] text-[11px] font-mono font-bold uppercase tracking-[0.16em] transition-colors"
                     >
-                      {isAr ? feature.skyscraperAd.ctaAr : feature.skyscraperAd.ctaEn}
+                      {isAr ? 'تسوقي مجموعة البريميوم ↗' : 'Shop The Vault →'}
                     </a>
                     <button
                       type="button"
                       onClick={() => handleCopyCoupon(feature.skyscraperAd.coupon)}
-                      className="text-[11px] font-mono text-white/90 hover:text-white inline-flex items-center gap-1.5 pt-1"
+                      className="text-[11px] font-mono text-[#E6C770] hover:text-white inline-flex items-center gap-1.5 pt-1"
                     >
                       {copiedCoupon ? (
-                        <Check className="w-3.5 h-3.5 text-emerald-300" />
+                        <Check className="w-3.5 h-3.5 text-emerald-400" />
                       ) : (
                         <Copy className="w-3.5 h-3.5" />
                       )}
@@ -410,7 +421,7 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                           ? isAr
                             ? 'تم نسخ الكود!'
                             : 'COPIED CODE'
-                          : `CODE: ${feature.skyscraperAd.coupon}`}
+                          : `PRIVÉ CODE: ${feature.skyscraperAd.coupon}`}
                       </span>
                     </button>
                   </div>
@@ -422,7 +433,7 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                     href={feature.skyscraperAd.ctaUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="relative aspect-square w-full block bg-black overflow-hidden group"
+                    className="relative aspect-square w-full block bg-black border-t border-[#D4AF37]/25 overflow-hidden group"
                   >
                     <Image
                       src={feature.skyscraperAd.image}
@@ -433,12 +444,12 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                     />
                   </a>
 
-                  <div className="bg-[#111111] px-4 py-2.5 flex items-center justify-between text-[10px] font-mono uppercase tracking-wider text-neutral-300">
-                    <a href={`#premium-edit-${channelId}`} className="hover:text-[#D4AF37]">
-                      ★ {isAr ? 'البريميوم' : 'Premium Edit ↓'}
+                  <div className="bg-[#07080B] border-t border-[#D4AF37]/25 px-4 py-2.5 flex items-center justify-between text-[10px] font-mono uppercase tracking-wider text-neutral-300">
+                    <a href={`#premium-edit-${channelId}`} className="text-[#E6C770] hover:text-white font-bold">
+                      ★ {isAr ? 'البريميوم' : 'Premium Vault ↓'}
                     </a>
-                    <a href={`#standard-edit-${channelId}`} className="hover:text-white">
-                      • {isAr ? 'الستاندرد' : 'Standard Edit ↓'}
+                    <a href={`#standard-edit-${channelId}`} className="hover:text-[#E6C770]">
+                      ✦ {isAr ? 'الستاندرد' : 'Standard Edit ↓'}
                     </a>
                   </div>
                 </div>
@@ -535,28 +546,32 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
           </div>
         </section>
 
-        {/* 6. SEPARATE ARRANGED OMNIA STORES LIST 1 — THE PREMIUM EDIT */}
-        <section id={`premium-edit-${channelId}`} className="scroll-mt-24 space-y-6">
+        {/* 6. SEPARATE ARRANGED OMNIA STORES LIST 1 — HAUTE JOAILLERIE PREMIUM VAULT */}
+        <section
+          id={`premium-edit-${channelId}`}
+          className="bazaar-dark-band scroll-mt-24 bg-gradient-to-b from-[#0A0B0F] to-[#11131B] text-white px-5 sm:px-10 py-12 border border-[#D4AF37]/40 shadow-[0_24px_64px_rgba(0,0,0,0.18)] space-y-8"
+        >
           <BazaarSectionHeading
-            title={isAr ? 'تشكيلة البريميوم • أمنية ستورز' : 'THE PREMIUM EDIT • OMNIA STORES'}
+            title={isAr ? 'خزانة البريميوم الملكية • أمنية ستورز' : 'THE PREMIUM VAULT • OMNIA STORES'}
+            dark
           />
-          <p className="text-center text-xs font-mono uppercase tracking-widest text-neutral-500">
+          <p className="text-center text-xs font-mono uppercase tracking-[0.22em] text-[#D4AF37]">
             {isAr
-              ? 'إعلان تجاري • أطقم السهرة الملكية بفضة 925 المعتمدة'
-              : 'ADVERTISEMENT • HAUTE COUTURE 4-PIECE PARURES & BRIDAL VAULT'}
+              ? 'إعلان حصري • أطقم الكوتور بـ 4 قطع • فضة إسترلينية 925 معتمدة • توصيل خاص خلال 24 ساعة'
+              : 'EXCLUSIVE VAULT • HAUTE COUTURE 4-PIECE PARURES • TRIPLE RHODIUM 925 • UAE 24H DISPATCH'}
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
             {channel.omniaAdSlot.premiumList.map((prod) => (
               <div
                 key={prod.id}
-                className="group flex flex-col justify-between space-y-3 border border-neutral-200 p-4 bg-white"
+                className="group flex flex-col justify-between space-y-4 border border-[#D4AF37]/30 hover:border-[#D4AF37] p-5 bg-[#141720] shadow-xl transition-all"
               >
                 <a
                   href={prod.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-100 block"
+                  className="relative aspect-[4/3.6] w-full overflow-hidden bg-black block border border-[#D4AF37]/20"
                 >
                   <Image
                     src={prod.image}
@@ -565,23 +580,23 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                     unoptimized
                     className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
                   />
-                  <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#111111] text-[#D4AF37] text-[9px] font-mono font-bold uppercase tracking-wider inline-flex items-center gap-1">
-                    <Crown className="w-2.5 h-2.5" />
-                    <span>{isAr ? 'بريميوم' : 'PREMIUM'}</span>
+                  <span className="absolute top-3 left-3 px-2.5 py-1 bg-[#D4AF37] text-[#0A0B0F] text-[9px] font-mono font-extrabold uppercase tracking-widest inline-flex items-center gap-1 shadow">
+                    <Crown className="w-3 h-3" />
+                    <span>{isAr ? 'بريميوم حصري' : 'PREMIUM VAULT'}</span>
                   </span>
                 </a>
 
-                <div className="space-y-1 text-center">
-                  <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-neutral-500 block">
-                    OMNIA STORES
+                <div className="space-y-1.5 text-center">
+                  <span className="text-[10px] font-mono uppercase tracking-[0.22em] text-[#D4AF37] block">
+                    OMNIA STORES • HAUTE JOAILLERIE
                   </span>
-                  <h3 className="text-base font-serif font-normal text-[#111111] leading-snug">
+                  <h3 className="text-lg font-serif font-normal text-white leading-snug">
                     {isAr ? prod.titleAr : prod.titleEn}
                   </h3>
-                  <p className="text-xs font-mono text-neutral-500">
+                  <p className="text-xs font-mono text-neutral-300">
                     {isAr ? prod.specAr : prod.specEn}
                   </p>
-                  <p className="text-sm font-mono font-bold text-[#111111] pt-1">
+                  <p className="text-base font-serif font-bold text-[#E6C770] pt-1">
                     {formatAmt(prod.priceAed)}
                   </p>
                 </div>
@@ -590,20 +605,19 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                   href={prod.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-2.5 border border-[#111111] bg-[#111111] text-white hover:bg-white hover:text-[#111111] text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-center transition-colors block"
+                  className="w-full py-3 bg-[#D4AF37] hover:bg-[#F3E5AB] text-[#0A0B0F] text-[10px] font-mono font-extrabold uppercase tracking-[0.2em] text-center transition-colors block"
                 >
-                  {isAr ? 'تسوقي من omniastores.com' : 'SHOP AT OMNIASTORES.COM'}
+                  {isAr ? 'اقتناء من omniastores.com ↗' : 'ACQUIRE AT OMNIASTORES.COM ↗'}
                 </a>
               </div>
             ))}
           </div>
         </section>
 
-        {/* 7. BLACK EDITORIAL CAMPAIGN BAND — RECENT PRODUCT DROPS */}
-        <section className="bazaar-dark-band bg-[#111111] text-white px-5 sm:px-10 py-10 space-y-8">
+        {/* 7. IVORY ATELIER CAMPAIGN BAND — RECENT PRODUCT DROPS */}
+        <section className="bg-[#F8F6F0] border border-[#E2DCCE] px-5 sm:px-10 py-10 space-y-8">
           <BazaarSectionHeading
             title={isAr ? 'إصدارات حديثة • عدسة أمنية' : 'RECENT DROPS SPOTLIGHT'}
-            dark
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             {channel.omniaAdSlot.recentShowcaseStrip.map((rec) => (
@@ -612,9 +626,9 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                 href={rec.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group grid grid-cols-1 sm:grid-cols-12 gap-5 items-center border border-white/15 p-4 hover:border-white/50 transition-colors"
+                className="group grid grid-cols-1 sm:grid-cols-12 gap-5 items-center bg-white border border-[#DFD9C9] p-4 hover:border-[#8B6508] transition-colors shadow-xs"
               >
-                <div className="sm:col-span-5 relative aspect-[4/3] w-full overflow-hidden bg-black">
+                <div className="sm:col-span-5 relative aspect-[4/3] w-full overflow-hidden bg-neutral-100">
                   <Image
                     src={rec.image}
                     alt={isAr ? rec.titleAr : rec.titleEn}
@@ -624,18 +638,18 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
                   />
                 </div>
                 <div className="sm:col-span-7 space-y-2">
-                  <span className="text-[9px] font-mono uppercase tracking-[0.22em] text-[#D4AF37] block">
+                  <span className="text-[9px] font-mono uppercase tracking-[0.22em] text-[#8B6508] block font-bold">
                     {isAr ? rec.badgeAr : rec.badgeEn} • OMNIA STORES
                   </span>
-                  <h3 className="text-lg font-serif font-normal text-white group-hover:underline">
+                  <h3 className="text-lg font-serif font-normal text-[#111111] group-hover:underline">
                     {isAr ? rec.titleAr : rec.titleEn}
                   </h3>
-                  <p className="text-xs font-mono text-neutral-400">
+                  <p className="text-xs font-mono text-neutral-600">
                     {isAr ? rec.specAr : rec.specEn}
                   </p>
-                  <p className="text-sm font-mono font-bold text-white flex items-center gap-1.5 pt-1">
+                  <p className="text-sm font-mono font-bold text-[#111111] flex items-center gap-1.5 pt-1">
                     <span>{formatAmt(rec.priceAed)}</span>
-                    <ArrowUpRight className="w-3.5 h-3.5 text-[#D4AF37]" />
+                    <ArrowUpRight className="w-3.5 h-3.5 text-[#8B6508]" />
                   </p>
                 </div>
               </a>

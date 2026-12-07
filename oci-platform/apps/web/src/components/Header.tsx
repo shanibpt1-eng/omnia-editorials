@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Sun, Moon, Sparkles, ShoppingBag, ArrowUpRight, Menu, X, ChevronDown, Compass, BookOpen, Scale, Award, Calendar, Newspaper, Mic, FileText, HelpCircle } from 'lucide-react';
+import { Sun, Moon, Sparkles, ShoppingBag, ArrowUpRight, Menu, X, ChevronDown, Compass, BookOpen, Scale, Award, Calendar, Newspaper, Mic, FileText, HelpCircle, Search, Globe } from 'lucide-react';
 import { useLuxury } from './ThemeProvider';
 
 export function Header() {
@@ -36,6 +36,108 @@ export function Header() {
     { label: language === 'ar' ? 'الأسئلة الشائعة (100 سؤال)' : 'Omnia 100-FAQ Encyclopedia', desc: language === 'ar' ? '100 إجابة موثقة بالعربية والإنجليزية' : '100 verified EN/AR guides & schema', href: '/faqs', icon: HelpCircle, badge: '100 FAQS' },
     { label: language === 'ar' ? 'مركز البيانات الصحفية' : 'Press Releases', desc: language === 'ar' ? 'البيانات الرسمية والحزم الإعلامية' : 'Official announcements & media kits', href: '/press-releases', icon: FileText, badge: 'WIRE' },
   ];
+
+  const isBazaarChannel = [
+    '/fashion',
+    '/beauty',
+    '/shopping',
+    '/celebrity',
+    '/culture',
+    '/wedding',
+  ].includes(pathname || '');
+
+  const bazaarNavChannels = [
+    { href: '/fashion', en: 'FASHION', ar: 'الأزياء', hasChev: true },
+    { href: '/beauty', en: 'BEAUTY', ar: 'الجمال', hasChev: true },
+    { href: '/shopping', en: 'SHOPPING', ar: 'التسوق', hasChev: true },
+    { href: '/celebrity', en: 'CELEBRITY', ar: 'المشاهير', hasChev: true },
+    { href: '/culture', en: 'CULTURE', ar: 'الثقافة', hasChev: true },
+    { href: '/wedding', en: 'WEDDINGS', ar: 'الأعراس', hasChev: false },
+  ];
+
+  if (isBazaarChannel) {
+    const isAr = language === 'ar';
+    return (
+      <header className="sticky top-0 z-50 w-full bg-black text-white border-b border-neutral-800">
+        {/* Top Row: Search Left • Monumental Serif Masthead Center • Language & Subscribe White Pill Right */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-4">
+          {/* Left: Clean Search Bar + Subtle Back to Main Portal */}
+          <div className="flex items-center gap-3 min-w-0">
+            <Link
+              href="/magazine"
+              className="hidden sm:flex items-center gap-2 bg-white text-black px-3 py-1.5 text-xs font-sans w-44 md:w-52 justify-between hover:bg-neutral-100 transition-colors"
+              aria-label="Search editorial magazine"
+            >
+              <span className="text-neutral-500 truncate">
+                {isAr ? 'ابحث في المجلة...' : 'Search stories & sets'}
+              </span>
+              <Search className="w-3.5 h-3.5 text-black shrink-0" />
+            </Link>
+            <Link
+              href="/"
+              className="text-[11px] font-sans uppercase tracking-[0.16em] text-neutral-300 hover:text-white whitespace-nowrap"
+            >
+              {isAr ? 'الرئيسية' : '← Portal'}
+            </Link>
+          </div>
+
+          {/* Center: Classic Condensed High-Fashion Serif Masthead */}
+          <Link href="/" className="text-center shrink-0" aria-label="The Vogue News Home">
+            <span
+              className="text-xl sm:text-[32px] font-normal tracking-[0.04em] text-white uppercase leading-none block"
+              style={{ fontFamily: "'Didot', 'Bodoni 72', 'Bodoni MT', Georgia, serif" }}
+            >
+              {isAr ? 'ذا فوغ نيوز' : 'THE VOGUE NEWS'}
+            </span>
+          </Link>
+
+          {/* Right: Bilingual Toggle & Crisp White Subscribe CTA */}
+          <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
+            <button
+              type="button"
+              onClick={() => setLanguage(isAr ? 'en' : 'ar')}
+              className="px-2 py-1 text-[11px] font-mono uppercase text-neutral-200 hover:text-white border border-neutral-700 inline-flex items-center gap-1"
+              title="Toggle English / Arabic"
+            >
+              <Globe className="w-3 h-3" />
+              <span>{isAr ? 'EN' : 'العربية'}</span>
+            </button>
+            <a
+              href="https://omniastores.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3.5 sm:px-4 py-1.5 bg-white text-black hover:bg-neutral-200 text-xs font-sans font-bold tracking-wide transition-colors whitespace-nowrap"
+            >
+              {isAr ? 'تسوق الآن' : 'Subscribe'}
+            </a>
+          </div>
+        </div>
+
+        {/* Second Black Row: Exact Bazaar Channel Strip */}
+        <div className="bg-black border-t border-neutral-900">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-center gap-5 sm:gap-8 overflow-x-auto scrollbar-none text-[11px] font-sans font-semibold tracking-[0.16em]">
+            {bazaarNavChannels.map((ch) => {
+              const active = pathname === ch.href;
+              return (
+                <Link
+                  key={ch.href}
+                  href={ch.href}
+                  className={`py-2 border-b-2 transition-colors whitespace-nowrap inline-flex items-center gap-1 ${
+                    active
+                      ? 'border-white text-white font-bold'
+                      : 'border-transparent text-neutral-200 hover:text-white'
+                  }`}
+                >
+                  <span>{isAr ? ch.ar : ch.en}</span>
+                  {ch.hasChev && <ChevronDown className="w-3 h-3 opacity-80" />}
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </header>
+    );
+  }
 
   return (
     <header className="sticky top-0 z-50 w-full max-w-full transition-colors duration-300">

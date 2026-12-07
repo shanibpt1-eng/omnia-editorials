@@ -135,12 +135,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark w-full max-w-full overflow-x-hidden" suppressHydrationWarning>
-      <body className="dark antialiased min-h-screen flex flex-col bg-[#0A0D14] text-[#F4F5F8] selection:bg-gold selection:text-black w-full max-w-full overflow-x-hidden relative">
+    <html lang="en" className="dark w-full max-w-full overflow-x-clip" suppressHydrationWarning>
+      <body className="dark antialiased min-h-screen flex flex-col bg-[#0A0D14] text-[#F4F5F8] selection:bg-gold selection:text-black w-full max-w-full overflow-x-clip relative">
         <ThemeProvider>
-          <div className="flex flex-col min-h-screen pb-14 sm:pb-0 w-full max-w-full overflow-x-hidden relative">
+          <div className="flex flex-col min-h-screen pb-14 sm:pb-0 w-full max-w-full overflow-x-clip relative">
             <Header />
-            <main className="flex-1 w-full max-w-full overflow-x-hidden">
+            <main className="flex-1 w-full max-w-full overflow-x-clip">
               {children}
             </main>
             <Footer />

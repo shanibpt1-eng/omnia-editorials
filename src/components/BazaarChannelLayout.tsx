@@ -26,20 +26,6 @@ interface BazaarChannelLayoutProps {
   channelId: BazaarChannelId;
 }
 
-const ORDERED_BAZAAR_NAV: {
-  id: BazaarChannelId;
-  href: string;
-  labelEn: string;
-  labelAr: string;
-}[] = [
-  { id: 'fashion', href: '/fashion', labelEn: 'FASHION', labelAr: 'الأزياء' },
-  { id: 'beauty', href: '/beauty', labelEn: 'BEAUTY', labelAr: 'الجمال' },
-  { id: 'shopping', href: '/shopping', labelEn: 'SHOPPING', labelAr: 'التسوق' },
-  { id: 'celebrity', href: '/celebrity', labelEn: 'CELEBRITY', labelAr: 'المشاهير' },
-  { id: 'culture', href: '/culture', labelEn: 'CULTURE', labelAr: 'الثقافة' },
-  { id: 'wedding', href: '/wedding', labelEn: 'WEDDINGS', labelAr: 'الأعراس' },
-];
-
 function BazaarSectionHeading({
   title,
   dark = false,
@@ -110,39 +96,17 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
   return (
     <div
       dir={isAr ? 'rtl' : 'ltr'}
-      className={`min-h-screen bg-white text-[#111111] ${isAr ? 'font-arabic text-right' : 'text-left'}`}
+      className={`bazaar-paper min-h-screen bg-white text-[#111111] ${isAr ? 'font-arabic text-right' : 'text-left'}`}
     >
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }}
       />
 
-      {/* 1. BLACK HARPER'S BAZAAR CHANNEL SUB-HEADER BAR */}
-      <div className="bg-black text-white border-b border-neutral-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-center gap-6 sm:gap-9 overflow-x-auto scrollbar-none text-[11px] font-sans font-semibold tracking-[0.16em]">
-          {ORDERED_BAZAAR_NAV.map((nav) => {
-            const active = nav.id === channelId;
-            return (
-              <Link
-                key={nav.id}
-                href={nav.href}
-                className={`py-2 border-b-2 transition-colors whitespace-nowrap ${
-                  active
-                    ? 'border-white text-white font-bold'
-                    : 'border-transparent text-neutral-300 hover:text-white'
-                }`}
-              >
-                {isAr ? nav.labelAr : nav.labelEn}
-              </Link>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* 2. TOP SOFT-GRAY LEADERBOARD ADVERTISEMENT BAND (728x90 PROPORTION) */}
+      {/* 1. TOP SOFT-GRAY LEADERBOARD ADVERTISEMENT BAND (728x90 PROPORTION) */}
       <div className="bg-[#F2F2F2] py-5 px-4">
         <div className="max-w-[740px] mx-auto">
-          <div className="bg-[#EB1000] text-white px-5 py-3 flex items-center justify-between gap-4 shadow-xs">
+          <div className="bazaar-red-band bg-[#EB1000] text-white px-5 py-3 flex items-center justify-between gap-4 shadow-xs">
             <div className="flex items-center gap-4 min-w-0">
               <div className="relative w-14 h-12 shrink-0 bg-black overflow-hidden hidden sm:block">
                 <Image
@@ -398,13 +362,13 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
           </div>
 
           {/* RIGHT COLUMN: PURE STICKY 300x600 VERTICAL SKYSCRAPER ADVERTISEMENT ONLY (MIRRORS SCREENSHOTS 2, 3, 4) */}
-          <aside className="w-full lg:w-[300px] shrink-0 lg:sticky lg:top-24">
+          <aside className="w-full lg:w-[300px] shrink-0 lg:sticky lg:top-28">
             <div className="space-y-1.5">
               <p className="text-[9px] font-mono uppercase tracking-[0.22em] text-neutral-400 text-center">
                 {isAr ? feature.skyscraperAd.eyebrowAr : feature.skyscraperAd.eyebrowEn}
               </p>
 
-              <div className="bg-[#EB1000] text-white overflow-hidden shadow-md flex flex-col justify-between min-h-[580px]">
+              <div className="bazaar-red-band bg-[#EB1000] text-white overflow-hidden shadow-md flex flex-col justify-between min-h-[580px]">
                 <div className="px-6 pt-8 pb-6 text-center space-y-4">
                   <div className="flex items-center justify-center">
                     <span className="text-base font-serif font-bold tracking-[0.22em] uppercase">
@@ -636,7 +600,7 @@ export function BazaarChannelLayout({ channelId }: BazaarChannelLayoutProps) {
         </section>
 
         {/* 7. BLACK EDITORIAL CAMPAIGN BAND — RECENT PRODUCT DROPS */}
-        <section className="bg-[#111111] text-white px-5 sm:px-10 py-10 space-y-8">
+        <section className="bazaar-dark-band bg-[#111111] text-white px-5 sm:px-10 py-10 space-y-8">
           <BazaarSectionHeading
             title={isAr ? 'إصدارات حديثة • عدسة أمنية' : 'RECENT DROPS SPOTLIGHT'}
             dark

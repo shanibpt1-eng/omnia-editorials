@@ -19,14 +19,14 @@ nextjs-portal,
   }
 
   html {
-    overflow-x: hidden;
+    overflow-x: clip;
     max-width: 100%;
     width: 100%;
     -webkit-text-size-adjust: 100%;
   }
 
   body {
-    overflow-x: hidden;
+    overflow-x: clip;
     max-width: 100%;
     width: 100%;
     position: relative;
@@ -35,7 +35,7 @@ nextjs-portal,
 
   main, section, footer {
     max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   body {
@@ -80,4 +80,30 @@ nextjs-portal,
   background: #16171d;
   border: 1px solid #23252e;
   border-radius: 0.75rem;
+}
+
+/* Pure Harper's Bazaar White-Paper Print Styling Isolation */
+.bazaar-paper {
+  background-color: #FFFFFF !important;
+  color: #111111 !important;
+}
+
+.bazaar-paper h1,
+.bazaar-paper h2,
+.bazaar-paper h3,
+.bazaar-paper h4,
+.bazaar-paper h5,
+.bazaar-paper h6 {
+  color: #111111 !important;
+  font-family: 'Didot', 'Bodoni 72', 'Bodoni MT', 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+.bazaar-paper .bazaar-red-band h1,
+.bazaar-paper .bazaar-red-band h2,
+.bazaar-paper .bazaar-red-band h3,
+.bazaar-paper .bazaar-red-band p,
+.bazaar-paper .bazaar-dark-band h1,
+.bazaar-paper .bazaar-dark-band h2,
+.bazaar-paper .bazaar-dark-band h3 {
+  color: #FFFFFF !important;
 }

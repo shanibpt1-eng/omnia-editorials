@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 import { 
   Volume2, 
   VolumeX, 
@@ -38,8 +39,18 @@ const SIDE_VIDEOS = [
 ];
 
 export function OmniaSideVideoAd() {
+  const pathname = usePathname();
   const { language } = useLuxury();
   const isAr = language === 'ar';
+
+  const isBazaarChannel = [
+    '/fashion',
+    '/beauty',
+    '/shopping',
+    '/celebrity',
+    '/culture',
+    '/wedding',
+  ].includes(pathname || '');
 
   const [currentVideoIdx, setCurrentVideoIdx] = useState(0);
   const [isMuted, setIsMuted] = useState(true);
@@ -68,7 +79,7 @@ export function OmniaSideVideoAd() {
     }
   }, [currentVideoIdx, isMinimized]);
 
-  if (!isVisible) return null;
+  if (!isVisible || isBazaarChannel) return null;
 
   const toggleMute = (e: React.MouseEvent) => {
     e.stopPropagation();

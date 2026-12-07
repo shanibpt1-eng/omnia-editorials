@@ -33,24 +33,24 @@ body.light {
 }
 
 html {
-  overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100%;
   width: 100%;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100%;
   width: 100%;
   position: relative;
   -webkit-text-size-adjust: 100%;
 }
 
-/* Strict Mobile Viewport Containment: Prevent animated marquees and wide children from expanding scroll width */
+/* Strict Mobile Viewport Containment: Prevent animated marquees and wide children from expanding scroll width without disabling sticky positioning */
 main, section, footer {
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -117,30 +117,87 @@ body.dark {
   color: #F4F5F8 !important;
 }
 
-/* Standard headings in dark mode default to pure crisp white */
-.dark h1:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h2:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h3:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h4:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h5:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h6:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h1:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h2:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h3:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h4:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h5:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h6:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]) {
+/* Standard headings in dark mode default to pure crisp white, EXCEPT inside Bazaar White-Paper channel layouts */
+.dark h1:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h2:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h3:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h4:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h5:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h6:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h1:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h2:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h3:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h4:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h5:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h6:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *) {
   color: #FFFFFF !important;
 }
 
-.dark h1 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h2 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h3 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-.dark h4 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h1 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h2 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h3 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]),
-html.dark h4 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]) {
+/* Pure Harper's Bazaar White-Paper Print Styling Isolation */
+.bazaar-paper {
+  background-color: #FFFFFF !important;
+  color: #111111 !important;
+}
+
+.bazaar-paper h1,
+.bazaar-paper h2,
+.bazaar-paper h3,
+.bazaar-paper h4,
+.bazaar-paper h5,
+.bazaar-paper h6,
+.dark .bazaar-paper h1,
+.dark .bazaar-paper h2,
+.dark .bazaar-paper h3,
+.dark .bazaar-paper h4,
+html.dark .bazaar-paper h1,
+html.dark .bazaar-paper h2,
+html.dark .bazaar-paper h3,
+html.dark .bazaar-paper h4 {
+  color: #111111 !important;
+  font-family: 'Didot', 'Bodoni 72', 'Bodoni MT', 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+.bazaar-paper .bazaar-red-band h1,
+.bazaar-paper .bazaar-red-band h2,
+.bazaar-paper .bazaar-red-band h3,
+.bazaar-paper .bazaar-red-band p,
+.bazaar-paper .bazaar-dark-band h1,
+.bazaar-paper .bazaar-dark-band h2,
+.bazaar-paper .bazaar-dark-band h3,
+.dark .bazaar-paper .bazaar-red-band h1,
+.dark .bazaar-paper .bazaar-red-band h2,
+.dark .bazaar-paper .bazaar-red-band h3,
+.dark .bazaar-paper .bazaar-dark-band h1,
+.dark .bazaar-paper .bazaar-dark-band h2,
+.dark .bazaar-paper .bazaar-dark-band h3 {
+  color: #FFFFFF !important;
+}
+
+.dark h1 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h2 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h3 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+.dark h4 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h1 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h2 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h3 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *),
+html.dark h4 a:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not([class*="text-[#8B6508]"]):not(.bazaar-paper *) {
+  color: #FFFFFF !important;
+}
+
+.light h1:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not(.stay-white):not([class*="text-white"]):not(.dark-surface *):not(.dark-surface):not(.bazaar-paper *),
+.light h2:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not(.stay-white):not([class*="text-white"]):not(.dark-surface *):not(.dark-surface):not(.bazaar-paper *),
+.light h3:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not(.stay-white):not([class*="text-white"]):not(.dark-surface *):not(.dark-surface):not(.bazaar-paper *),
+.light h4:not([class*="text-gold"]):not([class*="gold-gradient-text"]):not(.stay-white):not([class*="text-white"]):not(.dark-surface *):not(.dark-surface):not(.bazaar-paper *) {
+  color: #0F121C !important;
+}
+
+/* Re-assert white headings inside Bazaar promo/dark bands in light OR dark mode */
+html .bazaar-paper .bazaar-red-band h1,
+html .bazaar-paper .bazaar-red-band h2,
+html .bazaar-paper .bazaar-red-band h3,
+html .bazaar-paper .bazaar-dark-band h1,
+html .bazaar-paper .bazaar-dark-band h2,
+html .bazaar-paper .bazaar-dark-band h3 {
   color: #FFFFFF !important;
 }
 

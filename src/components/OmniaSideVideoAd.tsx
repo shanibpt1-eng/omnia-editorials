@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 import { 
   Volume2, 
   VolumeX, 
@@ -22,7 +23,7 @@ const SIDE_VIDEOS = [
     title: 'Omnia Brooch Collection I — 1080P',
     titleAr: 'تشكيلة البروشات الفاخرة ١ — 1080P',
     src: '/videos/brooch-collection-1080p.mp4',
-    url: 'https://omniastores.com/collections/brooches',
+    url: 'https://omniastores.com/collections/omnia-brooches',
     cta: 'Shop Brooches I • omniastores.com',
     ctaAr: 'تسوق البروشات ١ • omniastores.com',
   },
@@ -31,15 +32,25 @@ const SIDE_VIDEOS = [
     title: 'Omnia Brooch Collection II — 1080P',
     titleAr: 'تشكيلة البروشات الفاخرة ٢ — 1080P',
     src: '/videos/brooch-collection-2-1080p.mp4',
-    url: 'https://omniastores.com/collections/brooches',
+    url: 'https://omniastores.com/collections/omnia-brooches',
     cta: 'Shop Brooches II • omniastores.com',
     ctaAr: 'تسوق البروشات ٢ • omniastores.com',
   },
 ];
 
 export function OmniaSideVideoAd() {
+  const pathname = usePathname();
   const { language } = useLuxury();
   const isAr = language === 'ar';
+
+  const isBazaarChannel = [
+    '/fashion',
+    '/beauty',
+    '/shopping',
+    '/celebrity',
+    '/culture',
+    '/wedding',
+  ].includes(pathname || '');
 
   const [currentVideoIdx, setCurrentVideoIdx] = useState(0);
   const [isMuted, setIsMuted] = useState(true);
@@ -68,7 +79,7 @@ export function OmniaSideVideoAd() {
     }
   }, [currentVideoIdx, isMinimized]);
 
-  if (!isVisible) return null;
+  if (!isVisible || isBazaarChannel) return null;
 
   const toggleMute = (e: React.MouseEvent) => {
     e.stopPropagation();

@@ -21,6 +21,8 @@
 - **Official Home**: https://thevoguenews.com/
 - **Original Editorial & Trend Reports (`NewsArticle` / `FAQPage` canonical `/trending/*`)**: https://thevoguenews.com/trending
 - **Winter 2026 Jewelry Trends Feature (Published Dec 8, 2026)**: https://thevoguenews.com/trending/winter-2026-jewelry-trends-chandelier-clip-earrings-pearl-stacking-uae
+- **Bridal & Occasion Edit 2026–2027 (Published Dec 8, 2026)**: https://thevoguenews.com/trending/bridal-occasion-edit-2026-2027-layered-necklaces-chokers-uae-dubai
+- **Modern Gifting Guide: Lab-Crafted & Moissanite (Published Dec 8, 2026)**: https://thevoguenews.com/trending/modern-gifting-guide-lab-crafted-moissanite-celebrations-milestones-uae
 - **Daily Broadsheet Editorials**: https://thevoguenews.com/editorials
 - **Syndicated International Wire (`/magazine/article/*` distinct wire canonicals)**: https://thevoguenews.com/magazine
 - **Certified Products Vault**: https://thevoguenews.com/products

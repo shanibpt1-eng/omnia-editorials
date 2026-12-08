@@ -137,38 +137,39 @@ export default function TrendingEditorialHub() {
               </span>
             </Link>
 
-            <div className="p-4 rounded-xl bg-white/80 dark:bg-white/[0.03] border border-neutral-200 dark:border-white/10 space-y-2">
-              <span className="inline-block px-2 py-0.5 rounded bg-neutral-200 dark:bg-white/10 text-neutral-700 dark:text-neutral-300 text-[9px] font-mono font-bold uppercase tracking-wider">
-                {isAr ? 'قريباً • 2' : 'UP NEXT • QUEUE #2'}
+            <Link
+              href="/trending/bridal-occasion-edit-2026-2027-layered-necklaces-chokers-uae-dubai"
+              className="p-4 rounded-xl bg-white dark:bg-[#131824] border-2 border-gold/60 hover:border-gold transition-all space-y-2 block group"
+            >
+              <span className="inline-block px-2 py-0.5 rounded bg-gold text-black text-[9px] font-mono font-extrabold uppercase tracking-wider">
+                {isAr ? 'منشور اليوم • 2' : 'PUBLISHED NOW • POST #2'}
               </span>
-              <h3 className="font-serif font-bold text-sm text-neutral-900 dark:text-neutral-200 leading-snug">
+              <h3 className="font-serif font-bold text-sm text-neutral-950 dark:text-white group-hover:text-[#8B6508] dark:group-hover:text-gold leading-snug">
                 {isAr
                   ? 'دليل العرائس والمناسبات 2026–2027: تنسيق العقود والطبقات والتشوكر في دبي'
                   : 'Bridal & Occasion Edit (2026–2027): Styling Layered Necklaces, Chokers & Statement Sets for UAE/Dubai Events'}
               </h3>
-              <Link href="/wedding" className="text-[11px] font-mono text-neutral-500 hover:text-gold underline block">
-                {isAr ? 'معاينة أرشيف الزفاف ←' : 'Preview Bridal Hub →'}
-              </Link>
-            </div>
-
-            <div className="p-4 rounded-xl bg-white/80 dark:bg-white/[0.03] border border-neutral-200 dark:border-white/10 space-y-2">
-              <span className="inline-block px-2 py-0.5 rounded bg-neutral-200 dark:bg-white/10 text-neutral-700 dark:text-neutral-300 text-[9px] font-mono font-bold uppercase tracking-wider">
-                {isAr ? 'مجدول • 3' : 'QUEUED • QUEUE #3'}
+              <span className="text-[11px] font-mono text-[#8B6508] dark:text-gold font-bold inline-flex items-center gap-1">
+                {isAr ? 'اقرأ المقال الآن ←' : 'Read Full Post + AEO FAQs →'}
               </span>
-              <h3 className="font-serif font-bold text-sm text-neutral-900 dark:text-neutral-200 leading-snug">
+            </Link>
+
+            <Link
+              href="/trending/modern-gifting-guide-lab-crafted-moissanite-celebrations-milestones-uae"
+              className="p-4 rounded-xl bg-white dark:bg-[#131824] border-2 border-gold/60 hover:border-gold transition-all space-y-2 block group"
+            >
+              <span className="inline-block px-2 py-0.5 rounded bg-gold text-black text-[9px] font-mono font-extrabold uppercase tracking-wider">
+                {isAr ? 'منشور اليوم • 3' : 'PUBLISHED NOW • POST #3'}
+              </span>
+              <h3 className="font-serif font-bold text-sm text-neutral-950 dark:text-white group-hover:text-[#8B6508] dark:group-hover:text-gold leading-snug">
                 {isAr
                   ? 'دليل الهدايا الحديث: قطع المويسانيت المصممة مخبرياً للاحتفالات والمناسبات'
                   : 'Modern Gifting Guide: Lab-Crafted & Moissanite Pieces for Celebrations & Milestones'}
               </h3>
-              <a
-                href="https://omniastores.com/collections/moissanite"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[11px] font-mono text-neutral-500 hover:text-gold underline block"
-              >
-                {isAr ? 'مجموعة المويسانيت ↗' : 'Moissanite Vault at omniastores.com ↗'}
-              </a>
-            </div>
+              <span className="text-[11px] font-mono text-[#8B6508] dark:text-gold font-bold inline-flex items-center gap-1">
+                {isAr ? 'اقرأ المقال الآن ←' : 'Read Full Post + AEO FAQs →'}
+              </span>
+            </Link>
           </div>
         </section>
 

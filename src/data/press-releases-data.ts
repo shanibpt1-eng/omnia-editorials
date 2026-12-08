@@ -57,7 +57,7 @@ export const PRESS_RELEASES: PressRelease[] = [
     mediaContactEmail: 'press@omniastores.com',
     mediaContactPhone: '+971 4 800 66642',
     mediaKitDownloadUrl: '/press/omnia-stores-dcl-media-kit-2026.zip',
-    relatedBrandUrl: 'https://omniastores.com/collections/bridal-sets',
+    relatedBrandUrl: 'https://omniastores.com/collections/bridal-collection',
   },
   {
     id: 'pr-tvn-bilingual-launch-2026',

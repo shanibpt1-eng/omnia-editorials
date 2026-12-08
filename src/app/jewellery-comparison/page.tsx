@@ -285,7 +285,7 @@ export default function JewelleryComparisonPage() {
             </p>
           </div>
           <a
-            href="https://omniastores.com/collections/bridal-sets"
+            href="https://omniastores.com/collections/bridal-collection"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3 rounded-xl bg-gold hover:bg-gold-light text-black font-extrabold text-xs uppercase tracking-wider flex items-center gap-2 shadow-lg transition-all whitespace-nowrap"

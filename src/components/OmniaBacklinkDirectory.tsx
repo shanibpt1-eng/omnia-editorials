@@ -179,7 +179,7 @@ const BACKLINK_HUBS: BacklinkHub[] = [
   {
     category: 'Coordinated Gala Suites',
     categoryAr: 'أطقم السهرة والأعراس المتكاملة',
-    url: 'https://omniastores.com/collections/sets',
+    url: 'https://omniastores.com/collections/full-sets',
     title: 'Coordinated 4-Piece Royal Gala Suites',
     titleAr: 'أطقم سهرة ملكية متكاملة من 4 قطع',
     description: 'Complete 4-piece gala sets (necklace, earrings, bracelet, and ring) designed for royal GCC ceremonies and celebrations.',
@@ -369,7 +369,7 @@ export function OmniaBacklinkDirectory() {
               { labelEn: 'Freshwater Pearls UAE', labelAr: 'لؤلؤ المياه العذبة الطبيعي', url: 'https://omniastores.com/collections/pearl-sets' },
               { labelEn: 'Solitaire Rings Dubai', labelAr: 'خواتم سوليتير السهرات', url: 'https://omniastores.com/collections/rings' },
               { labelEn: 'Tabby 4-Split Payments Jewellery', labelAr: 'تقسيط مجوهرات تابي بدون فوائد', url: 'https://omniastores.com/collections/discounted-items' },
-              { labelEn: 'Dubai Central Lab Assayed Silver', labelAr: 'فضة مفحوصة بمختبر دبي المركزي', url: 'https://omniastores.com/collections/sets' },
+              { labelEn: 'Dubai Central Lab Assayed Silver', labelAr: 'فضة مفحوصة بمختبر دبي المركزي', url: 'https://omniastores.com/collections/full-sets' },
             ].map((kw, i) => (
               <a
                 key={i}

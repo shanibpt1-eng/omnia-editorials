@@ -42,7 +42,7 @@ const VIDEO_ADS: VideoAdSpec[] = [
     titleAr: 'تشكيلة البروشات الملكية — الإصدار الأول',
     ctaEn: 'Shop Brooches I',
     ctaAr: 'تسوق البروشات ١',
-    url: 'https://omniastores.com/collections/brooches',
+    url: 'https://omniastores.com/collections/omnia-brooches',
     trustEn: 'DCL 925 Assay Certified',
     trustAr: 'فضة 925 معتمدة من DCL',
   },
@@ -55,7 +55,7 @@ const VIDEO_ADS: VideoAdSpec[] = [
     titleAr: 'تشكيلة البروشات الراقية — الإصدار الثاني',
     ctaEn: 'Shop Brooches II',
     ctaAr: 'تسوق البروشات ٢',
-    url: 'https://omniastores.com/collections/brooches',
+    url: 'https://omniastores.com/collections/omnia-brooches',
     trustEn: '24h Express UAE & GCC Delivery',
     trustAr: 'توصيل 24 ساعة في الإمارات والخليج',
   },
@@ -264,7 +264,7 @@ export function OmniaFreeSpaceAdPanel() {
               <span>{copied ? (isAr ? 'تم النسخ!' : 'Copied: OMNIA-VIP15') : 'CODE: OMNIA-VIP15 (15% OFF)'}</span>
             </button>
             <a
-              href="https://omniastores.com/collections/brooches"
+              href="https://omniastores.com/collections/omnia-brooches"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3.5 py-1 rounded-full bg-gradient-to-r from-gold via-amber-300 to-[#AA8C2C] text-black text-[10px] font-extrabold uppercase tracking-wider flex items-center gap-1 hover:scale-105 transition-transform"

@@ -29,7 +29,7 @@ export const VERIFIED_COLLECTIONS: Collection[] = [
     title: 'Bridal Jewelry Sets',
     handle: 'bridal-jewelry-sets',
     description: 'Exquisite 925 Sterling Silver bridal jewellery sets adorned with AAA cubic zirconia and rhodium plating.',
-    canonicalUrl: 'https://omniastores.com/collections/bridal-jewelry-sets',
+    canonicalUrl: 'https://omniastores.com/collections/bridal-collection',
     syncedAt: new Date().toISOString(),
   },
   {
@@ -39,7 +39,7 @@ export const VERIFIED_COLLECTIONS: Collection[] = [
     title: 'Sterling Silver Necklaces',
     handle: 'sterling-silver-necklaces',
     description: 'Timeless luxury pendant necklaces and cascading chokers hand-crafted for special occasions.',
-    canonicalUrl: 'https://omniastores.com/collections/sterling-silver-necklaces',
+    canonicalUrl: 'https://omniastores.com/collections/necklaces',
     syncedAt: new Date().toISOString(),
   },
   {

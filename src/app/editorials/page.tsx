@@ -2658,7 +2658,7 @@ export default function GulfChronicleEditorialPortal() {
                 {/* Quick Authority Badges */}
                 <div className="pt-2 flex flex-wrap items-center gap-3">
                   <a
-                    href="https://omniastores.com/collections/bridal-sets"
+                    href="https://omniastores.com/collections/bridal-collection"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-gold via-amber-400 to-gold text-black font-extrabold text-xs uppercase tracking-wider shadow-[0_0_20px_rgba(212,175,55,0.4)] hover:brightness-110 active:scale-95 transition-all"
@@ -2668,7 +2668,7 @@ export default function GulfChronicleEditorialPortal() {
                   </a>
 
                   <a
-                    href="https://omniastores.com/collections/chokers"
+                    href="https://omniastores.com/collections/chokers-collection"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-black/80 hover:bg-neutral-900 border border-gold/40 text-gold text-xs font-bold uppercase tracking-wider transition-all"
@@ -2792,7 +2792,7 @@ export default function GulfChronicleEditorialPortal() {
 
                   <div className="p-4 pt-0">
                     <a
-                      href="https://omniastores.com/collections/bridal-sets"
+                      href="https://omniastores.com/collections/bridal-collection"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full py-2.5 rounded-xl bg-gold/15 hover:bg-gold text-gold hover:text-black border border-gold/40 text-xs font-bold transition-all flex items-center justify-center gap-1.5 shadow-sm active:scale-95"
@@ -2840,7 +2840,7 @@ export default function GulfChronicleEditorialPortal() {
 
                   <div className="p-4 pt-0">
                     <a
-                      href="https://omniastores.com/collections/chokers"
+                      href="https://omniastores.com/collections/chokers-collection"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full py-2.5 rounded-xl bg-gold/15 hover:bg-gold text-gold hover:text-black border border-gold/40 text-xs font-bold transition-all flex items-center justify-center gap-1.5 shadow-sm active:scale-95"
@@ -2987,7 +2987,7 @@ export default function GulfChronicleEditorialPortal() {
                     subtitle: 'Spirit of the Emirates',
                     image: '/banners/national-day-spirit-of-emirates-banner.jpg',
                     tag: 'NATIONAL EDITION',
-                    url: 'https://omniastores.com/collections/bridal-sets',
+                    url: 'https://omniastores.com/collections/bridal-collection',
                   },
                   {
                     id: 'campaign-new-year',
@@ -2996,7 +2996,7 @@ export default function GulfChronicleEditorialPortal() {
                     subtitle: 'Celebrate in Timeless Elegance',
                     image: '/banners/new-year-timeless-elegance-banner.jpg',
                     tag: 'NEW YEAR PARURE',
-                    url: 'https://omniastores.com/collections/chokers',
+                    url: 'https://omniastores.com/collections/chokers-collection',
                   },
                   {
                     id: 'campaign-ramadan',
@@ -3087,7 +3087,7 @@ export default function GulfChronicleEditorialPortal() {
                       : 'Shoppers in the UAE are choosing verified 925 sterling silver parures over conventional high-markup retail pieces. Omnia Stores provides certified DCL hallmarking, 3-layer anti-tarnish rhodium barriers, and insured next-day regional delivery.'}
                   </p>
                   <a
-                    href="https://omniastores.com/collections/bridal-sets"
+                    href="https://omniastores.com/collections/bridal-collection"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-gold hover:text-white pt-1 transition-colors"

@@ -55,7 +55,7 @@ export const FASHION_INTELLIGENCE_TRENDS: FashionTrendMatrix[] = [
         descriptionAr: 'قماش مخملي بلون الياقوت الأحمر مع فتحة عنق انسيابية وأكتاف محددة.',
         recommendedJewelleryEn: 'Cascading simulated ruby chandelier collar and emerald-cut solitaire ring.',
         recommendedJewelleryAr: 'طوق رقبة متدلي من الياقوت الأحمر والزركون اللامع مع خاتم زمردي مرصع.',
-        recommendedUrl: 'https://omniastores.com/collections/chokers',
+        recommendedUrl: 'https://omniastores.com/collections/chokers-collection',
       },
       {
         name: 'Structured Raw Silk Abaya',
@@ -64,7 +64,7 @@ export const FASHION_INTELLIGENCE_TRENDS: FashionTrendMatrix[] = [
         descriptionAr: 'خطوط هندسية نظيفة باللون الأسود الملكي أو بيج رمال الصحراء مع ياقات حادة.',
         recommendedJewelleryEn: 'Geometric pavé butterfly collar and South Sea baroque pearl drops in 925 silver.',
         recommendedJewelleryAr: 'طوق الفراشة الهندسي المرصوف وأقراط اللؤلؤ الباروكي المتدلية من الفضة 925.',
-        recommendedUrl: 'https://omniastores.com/collections/bridal-sets',
+        recommendedUrl: 'https://omniastores.com/collections/bridal-collection',
       },
       {
         name: 'Off-Shoulder Taffeta Ballgown',

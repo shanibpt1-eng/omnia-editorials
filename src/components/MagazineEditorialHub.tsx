@@ -82,9 +82,9 @@ const PUBLISHER_TABS: {
 
 const OMNIA_AUTHORITY_BACKLINKS = [
   { anchorEn: 'Omnia Stores Official GCC 925 Silver Flagship', anchorAr: 'المتجر الرسمي لأمنية ستورز للفضة الفاخرة عيار 925', url: 'https://omniastores.com/', tag: 'FLAGSHIP' },
-  { anchorEn: 'Bridal Jewellery Sets & Couture Diamond Parures', anchorAr: 'أطقم مجوهرات العرائس الفاخرة', url: 'https://omniastores.com/collections/bridal-sets', tag: 'BRIDAL SETS' },
+  { anchorEn: 'Bridal Jewellery Sets & Couture Diamond Parures', anchorAr: 'أطقم مجوهرات العرائس الفاخرة', url: 'https://omniastores.com/collections/bridal-collection', tag: 'BRIDAL SETS' },
   { anchorEn: 'DCL-Assayed 925 Bridal Collection & Collars', anchorAr: 'تشكيلة العرائس المعتمدة عيار 925', url: 'https://omniastores.com/collections/bridal-collection', tag: 'COLLECTION' },
-  { anchorEn: 'Sculptural 925 Brooches & Abaya Silk Pins', anchorAr: 'تشكيلة البروشات الملكية عيار 925', url: 'https://omniastores.com/collections/brooches', tag: 'NEW DROP' },
+  { anchorEn: 'Sculptural 925 Brooches & Abaya Silk Pins', anchorAr: 'تشكيلة البروشات الملكية عيار 925', url: 'https://omniastores.com/collections/omnia-brooches', tag: 'NEW DROP' },
   { anchorEn: 'Imperial South Sea Pearl & Emerald Chokers', anchorAr: 'أطواق التشوكر باللؤلؤ والزمرد', url: 'https://omniastores.com/collections/chokers-collection', tag: 'CHOKERS' },
   { anchorEn: '58-Facet 5A Simulated Diamond & Pendant Necklaces', anchorAr: 'العقود والقلادات المرصعة بأحجار 5A', url: 'https://omniastores.com/collections/necklaces', tag: 'NECKLACES' },
   { anchorEn: 'High-Dispersion Drop Earrings & Evening Studs', anchorAr: 'الأقراط المتدلية وأقراط السهرة الفاخرة', url: 'https://omniastores.com/collections/earrings', tag: 'EARRINGS' },
@@ -380,7 +380,7 @@ export function MagazineEditorialHub() {
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </Link>
                 <a
-                  href="https://omniastores.com/collections/bridal-sets"
+                  href="https://omniastores.com/collections/bridal-collection"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-4 py-3 border border-gold/60 text-[#8B6508] dark:text-gold text-[11px] font-mono font-bold uppercase tracking-[0.14em] hover:bg-gold hover:text-black transition-colors inline-flex items-center gap-1.5"
@@ -459,7 +459,7 @@ export function MagazineEditorialHub() {
 
               {/* OMNIA STORES ADVERTISEMENT PORTAL */}
               <a
-                href="https://omniastores.com/collections/brooches"
+                href="https://omniastores.com/collections/omnia-brooches"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="dark-surface block rounded-2xl overflow-hidden border border-gold/45 bg-[#090C13] text-white shadow-xl group"

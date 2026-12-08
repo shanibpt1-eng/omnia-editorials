@@ -105,7 +105,7 @@ export const EVENT_BLOGS_DATA: EventBlogDetail[] = [
     coverImage: '/events/upcoming-events-luxury-highlights-banner.jpg',
     promoTagEn: 'THE MAIN EVENT • EXCLUSIVE OFFERS',
     promoTagAr: 'الحدث الرئيسي • عروض حصرية',
-    canonicalStoreUrl: 'https://omniastores.com/collections/sets',
+    canonicalStoreUrl: 'https://omniastores.com/collections/full-sets',
     collectionNameEn: 'Gala & Bridal Sets',
     collectionNameAr: 'أطقم الغالا والعرائس',
     publication: 'Vogue Arabia Special Edition',
@@ -140,7 +140,7 @@ Furthermore, GCC shoppers can split their purchases into 4 interest-free install
     videoTitleAr: 'فيلم منصة العرض الرسمي لفعالية الحدث الرئيسي',
     videoBadgeEn: 'Main Event Runway Gala',
     videoBadgeAr: 'غالا الحدث الرئيسي',
-    videoCtaUrl: 'https://omniastores.com/collections/sets',
+    videoCtaUrl: 'https://omniastores.com/collections/full-sets',
     videoCtaTextEn: 'SHOP GALA SUITES ↗',
     videoCtaTextAr: 'تسوق أطقم الغالا ↗',
     featuredProducts: [
@@ -235,7 +235,7 @@ Furthermore, GCC shoppers can split their purchases into 4 interest-free install
       {
         titleEn: 'Omnia Stores Full Jewellery Sets Catalogue',
         titleAr: 'كتالوج أطقم مجوهرات أمنية ستورز الكامل',
-        url: 'https://omniastores.com/collections/sets',
+        url: 'https://omniastores.com/collections/full-sets',
         badgeEn: 'Full Suites',
         badgeAr: 'أطقم متكاملة'
       },
@@ -290,8 +290,8 @@ Designed with articulated links that drape fluidly over the decolletage, these p
 تتميز القطع بحلقات مفصلية مرنة تنساب بسلاسة فوق الرقبة، لتحاكي أثمن إبداعات البلاتين العالمية. تصفحي [عروض التخفيضات في أمنية ستورز](https://omniastores.com/collections/discounted-items) قبل نفاد الكميات المخصصة للموسم.`,
     section2TitleEn: 'Cocktail Hour & Midnight Gown Pairing',
     section2TitleAr: 'تنسيق مجوهرات ساعات السهرة وفساتين منتصف الليل',
-    section2BodyEn: `Whether attending an opulent gala ballroom at the Burj Al Arab or an intimate rooftop soirée in Riyadh’s Diplomatic Quarter, midnight velvet gowns require high-contrast radiance. A multi-row collar paired with matching drop earrings from the [Omnia Stores Sets](https://omniastores.com/collections/sets) collection provides breathtaking visual balance.`,
-    section2BodyAr: `سواء كنتِ تحضرين حفلاً باذخاً في برج العرب أو سهرة راقية في الحي الدبلوماسي بالرياض، فإن فساتين المخمل الأسود والداكن تحتاج إلى بريق فائق التباين. يمنحك طوق السهرة متعدد الصفوف المقترن بالأقراط المتطابقة من [مجموعة أطقم أمنية ستورز](https://omniastores.com/collections/sets) توازناً ساحراً.`,
+    section2BodyEn: `Whether attending an opulent gala ballroom at the Burj Al Arab or an intimate rooftop soirée in Riyadh’s Diplomatic Quarter, midnight velvet gowns require high-contrast radiance. A multi-row collar paired with matching drop earrings from the [Omnia Stores Sets](https://omniastores.com/collections/full-sets) collection provides breathtaking visual balance.`,
+    section2BodyAr: `سواء كنتِ تحضرين حفلاً باذخاً في برج العرب أو سهرة راقية في الحي الدبلوماسي بالرياض، فإن فساتين المخمل الأسود والداكن تحتاج إلى بريق فائق التباين. يمنحك طوق السهرة متعدد الصفوف المقترن بالأقراط المتطابقة من [مجموعة أطقم أمنية ستورز](https://omniastores.com/collections/full-sets) توازناً ساحراً.`,
     section3TitleEn: 'Safe Holiday Courier Delivery Guarantee',
     section3TitleAr: 'ضمان التوصيل السريع والمؤمن للأعياد',
     section3BodyEn: `With holiday festivities approaching, delivery precision is critical. Omnia Stores maintains dedicated logistics hubs in Dubai and Riyadh, guaranteeing that your New Year parure arrives in mint presentation packaging well ahead of December 31st. Visit [omniastores.com](https://omniastores.com) to lock in holiday promotional pricing.`,
@@ -383,7 +383,7 @@ Designed with articulated links that drape fluidly over the decolletage, these p
       {
         titleEn: 'Evening & Gala Sets Collection',
         titleAr: 'مجموعة أطقم السهرة والغالا',
-        url: 'https://omniastores.com/collections/sets',
+        url: 'https://omniastores.com/collections/full-sets',
         badgeEn: 'Gala Suites',
         badgeAr: 'أطقم سهرة'
       }
@@ -408,7 +408,7 @@ Designed with articulated links that drape fluidly over the decolletage, these p
     coverImage: '/events/christmas-sale-holiday-event.jpg',
     promoTagEn: 'CHRISTMAS SALE • UP TO 40% OFF',
     promoTagAr: 'عروض الكريسماس • خصم حتى 40%',
-    canonicalStoreUrl: 'https://omniastores.com/collections/sets',
+    canonicalStoreUrl: 'https://omniastores.com/collections/full-sets',
     collectionNameEn: 'Festive Holiday Suites',
     collectionNameAr: 'أطقم الأعياد الفاخرة',
     publication: "Harper's Bazaar Arabia Festive Edition",
@@ -418,10 +418,10 @@ Designed with articulated links that drape fluidly over the decolletage, these p
     section1TitleAr: 'فن إهداء الأعياد: أطقم الشلالات البراقة الساحرة',
     section1BodyEn: `Selecting the ideal festive holiday gift requires timeless sentiment combined with flawless craftsmanship. Omnia Stores presents its curated Christmas Sale featuring multi-tier fringe cascade necklaces with matching drop earrings and tennis bracelets at up to 40% off. 
 
-Every set is crafted from certified 925 silver and rhodium electroplated to ensure hypoallergenic wear and brilliant sparkle. Explore [Omnia Stores Festive Sets](https://omniastores.com/collections/sets) to discover holiday treasures ready for gifting.`,
+Every set is crafted from certified 925 silver and rhodium electroplated to ensure hypoallergenic wear and brilliant sparkle. Explore [Omnia Stores Festive Sets](https://omniastores.com/collections/full-sets) to discover holiday treasures ready for gifting.`,
     section1BodyAr: `يتطلب اختيار هدية العيد المثالية مزيجاً من المشاعر الدافئة والحرفية المتقنة. تقدم أمنية ستورز عروض الكريسماس الحصرية على القلائد الهامشية المتدرجة والأساور المتطابقة بخصومات تصل إلى 40%.
 
-تُصاغ كل قطعة من الفضة عيار 925 المطلية بالروديوم لتكون آمنة على البشرة ومقاومة للحساسية مع بريق لا يخبو. تصفحي [أطقم أمنية ستورز للأعياد](https://omniastores.com/collections/sets) لاكتشاف هدايا الموسم.`,
+تُصاغ كل قطعة من الفضة عيار 925 المطلية بالروديوم لتكون آمنة على البشرة ومقاومة للحساسية مع بريق لا يخبو. تصفحي [أطقم أمنية ستورز للأعياد](https://omniastores.com/collections/full-sets) لاكتشاف هدايا الموسم.`,
     section2TitleEn: 'Festive Velvet Packaging & Complimentary Greeting Envelopes',
     section2TitleAr: 'علب الهدايا المخملية الفاخرة والبطاقات الترحيبية المجانية',
     section2BodyEn: `Holiday gifting at Omnia Stores is elevated by bespoke presentation: every Christmas purchase includes a festive emerald and gold velvet gift chest, satin ribbon wrapping, and personalized handwritten calligraphy cards upon request.`,
@@ -447,7 +447,7 @@ Every set is crafted from certified 925 silver and rhodium electroplated to ensu
         originalPriceSar: 2805,
         discountPercentage: 40,
         image: '/editorial-looks/ruby-gala-parure.jpg',
-        productUrl: 'https://omniastores.com/collections/sets',
+        productUrl: 'https://omniastores.com/collections/full-sets',
         sku: 'OMN-RBY-01',
         metal: 'Certified 925 Sterling Silver • Rhodium Mirror Finish',
         gem: '5A Simulated Pigeon-Blood Rubies & Marquise Diamonds',
@@ -480,7 +480,7 @@ Every set is crafted from certified 925 silver and rhodium electroplated to ensu
         originalPriceSar: 2346,
         discountPercentage: 40,
         image: '/editorial-looks/crimson-teardrop-ruby-suite.jpg',
-        productUrl: 'https://omniastores.com/collections/sets',
+        productUrl: 'https://omniastores.com/collections/full-sets',
         sku: 'OMN-RBY-04',
         metal: 'Certified 925 Silver • Electrolytic Rhodium Protective Barrier',
         gem: '5A Pear-Cut Simulated Rubies & Round Brilliant Diamonds',
@@ -510,7 +510,7 @@ Every set is crafted from certified 925 silver and rhodium electroplated to ensu
       {
         titleEn: 'Shop Christmas Festive Jewellery Sets',
         titleAr: 'تسوق أطقم مجوهرات الكريسماس الفاخرة',
-        url: 'https://omniastores.com/collections/sets',
+        url: 'https://omniastores.com/collections/full-sets',
         badgeEn: 'Holiday Edit',
         badgeAr: 'مختارات الأعياد'
       },
@@ -960,7 +960,7 @@ Shoppers can apply promotional code **OMNIA1111** for additional savings. Visit 
       {
         titleEn: 'Signature Sets Collection',
         titleAr: 'مجموعة الأطقم المميزة',
-        url: 'https://omniastores.com/collections/sets',
+        url: 'https://omniastores.com/collections/full-sets',
         badgeEn: 'Sets',
         badgeAr: 'أطقم'
       }
@@ -985,7 +985,7 @@ Shoppers can apply promotional code **OMNIA1111** for additional savings. Visit 
     coverImage: '/events/national-day-spirit-of-emirates-banner.jpg',
     promoTagEn: 'UAE NATIONAL DAY • UP TO 40% OFF',
     promoTagAr: 'اليوم الوطني • خصم حتى 40%',
-    canonicalStoreUrl: 'https://omniastores.com/collections/sets',
+    canonicalStoreUrl: 'https://omniastores.com/collections/full-sets',
     collectionNameEn: 'National Day Sets Collection',
     collectionNameAr: 'تشكيلة أطقم اليوم الوطني',
     publication: 'Vogue Arabia Special UAE Edition',
@@ -995,10 +995,10 @@ Shoppers can apply promotional code **OMNIA1111** for additional savings. Visit 
     section1TitleAr: 'روح الاتحاد: أناقة سيادية للاحتفالات الوطنية',
     section1BodyEn: `UAE National Day stands as a tribute to visionary unity and boundless prosperity. To celebrate the 55th National Day, Omnia Stores presents an exclusive collection featuring up to 40% off sovereign bridal and gala parures. 
 
-Crafted with brilliant crystal marquise cuts set in heavy 925 silver, these pieces reflect the grandeur of UAE national galas. Shop the [Omnia Stores National Day Edit](https://omniastores.com/collections/sets).`,
+Crafted with brilliant crystal marquise cuts set in heavy 925 silver, these pieces reflect the grandeur of UAE national galas. Shop the [Omnia Stores National Day Edit](https://omniastores.com/collections/full-sets).`,
     section1BodyAr: `يقف اليوم الوطني الإماراتي شاهداً على وحدة الرؤية والازدهار العظيم. واحتفالاً بهذه المناسبة الخالدة، تطلق أمنية ستورز عروضاً حصرية تصل إلى 40% على أطقم العرائس والغالا الملكية.
 
-صيغت القطع بأحجار الماركيز البراقة والفضة الإسترلينية 925 المعتمدة لتعكس بهاء الاحتفالات الوطنية. استكشفي [مختارات اليوم الوطني في أمنية ستورز](https://omniastores.com/collections/sets).`,
+صيغت القطع بأحجار الماركيز البراقة والفضة الإسترلينية 925 المعتمدة لتعكس بهاء الاحتفالات الوطنية. استكشفي [مختارات اليوم الوطني في أمنية ستورز](https://omniastores.com/collections/full-sets).`,
     section2TitleEn: 'Styling for Official Galas & National Celebrations',
     section2TitleAr: 'تنسيق الإطلالات للمناسبات والاحتفالات الوطنية الرسمية',
     section2BodyEn: `Pair statement diamond collarets with rich emerald-green, crimson, or white silk gowns. The heavy rhodium coating ensures the metal maintains a liquid-platinum sheen under ballroom lighting.`,
@@ -1087,7 +1087,7 @@ Crafted with brilliant crystal marquise cuts set in heavy 925 silver, these piec
       {
         titleEn: 'UAE National Day Jewellery Collection',
         titleAr: 'مجموعة مجوهرات اليوم الوطني الإماراتي',
-        url: 'https://omniastores.com/collections/sets',
+        url: 'https://omniastores.com/collections/full-sets',
         badgeEn: 'National Day',
         badgeAr: 'اليوم الوطني'
       },
@@ -1357,7 +1357,7 @@ Set in certified 925 sterling silver with tarnish-proof rhodium and rose gold co
         originalPriceSar: 2346,
         discountPercentage: 40,
         image: '/editorial-looks/crimson-teardrop-ruby-suite.jpg',
-        productUrl: 'https://omniastores.com/collections/sets',
+        productUrl: 'https://omniastores.com/collections/full-sets',
         sku: 'OMN-RBY-VAL',
         metal: 'Certified 925 Silver • Electrolytic Rhodium Protective Barrier',
         gem: '5A Pear-Cut Simulated Rubies & Round Brilliant Diamonds',

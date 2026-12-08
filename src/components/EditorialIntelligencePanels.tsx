@@ -103,7 +103,7 @@ const TRENDING_FASHION_LOOKS = [
     stylingEn: 'Pairs effortlessly with ivory double-breasted tailoring and evening silk bisht abayas.',
     stylingAr: 'يتناغم مع البدلات العاجية الراقية والعباءات الحريرية للمناسبات المسائية.',
     image: '/omnia-luxury/sapphire-serpent-blazer-suite.jpg',
-    url: 'https://omniastores.com/collections/bridal-sets',
+    url: 'https://omniastores.com/collections/bridal-collection',
   },
   {
     id: 'look-canary-butterfly',
@@ -172,7 +172,7 @@ const CURATED_COLLECTIONS = [
     image: '/banners/the-statement-jewellery-edit.jpg',
     descEn: 'Floral, butterfly & imperial crest pins engineered for silk scarves, abayas, and structured blazers.',
     descAr: 'دبابيس فاخرة من الفضة 925 مصممة للشيلات والعباءات والبدلات الرسمية.',
-    url: 'https://omniastores.com/collections/brooches',
+    url: 'https://omniastores.com/collections/omnia-brooches',
   },
   {
     id: 'col-bridal',
@@ -216,7 +216,7 @@ const CURATED_COLLECTIONS = [
     image: '/banners/ruby-evenings.jpg',
     descEn: 'Regal crimson ruby suites delivering red-carpet fire for Arabian wedding evenings.',
     descAr: 'أطقم ياقوت قرمزي فاخرة لسهرات الأعراس والمناسبات الكبرى.',
-    url: 'https://omniastores.com/collections/bridal-sets',
+    url: 'https://omniastores.com/collections/bridal-collection',
   },
   {
     id: 'col-sapphire',
@@ -276,7 +276,7 @@ const EDITORIAL_BLOGS = [
       'ينصح خبراء التنسيق بتثبيت البروش أسفل عظمة الترقوة بثلاث بوصات أو على خط الكتف لإبراز الأقراط المتدلية دون تشتيت الانتباه.',
       'تتميز تشكيلة البروشات الجديدة في أمنية ستورز بهيكل خفيف الوزن من الفضة عيار 925 يضمن عدم شد الأقمشة الرقيقة مثل الكريب والأورجانزا الحريرية.',
     ],
-    ctaUrl: 'https://omniastores.com/collections/brooches',
+    ctaUrl: 'https://omniastores.com/collections/omnia-brooches',
   },
   {
     id: 'blog-bridal-comparison',
@@ -347,7 +347,7 @@ const RECOMMENDER_MAP: Record<
       metalEn: 'Solid 925 Silver + Triple Rhodium',
       metalAr: 'فضة 925 + طلاء روديوم ثلاثي',
       priceRange: 'AED 450 – 690',
-      url: 'https://omniastores.com/collections/bridal-sets',
+      url: 'https://omniastores.com/collections/bridal-collection',
     },
     mid: {
       titleEn: 'The Royal Empress Baroque Pearl & Flora Suite',
@@ -373,7 +373,7 @@ const RECOMMENDER_MAP: Record<
       metalEn: 'Solid 925 Silver + Micro-Pavé 5A',
       metalAr: 'فضة 925 خالصة + ترصيع بافيه',
       priceRange: 'AED 450 – 650',
-      url: 'https://omniastores.com/collections/brooches',
+      url: 'https://omniastores.com/collections/omnia-brooches',
     },
     mid: {
       titleEn: 'Pigeon-Blood Crimson Ruby Floral Gala Collar',
@@ -399,7 +399,7 @@ const RECOMMENDER_MAP: Record<
       metalEn: '925 Silver + 18K PVD Gold Accent',
       metalAr: 'فضة 925 + لمسات ذهب PVD عيار 18',
       priceRange: 'AED 480 – 680',
-      url: 'https://omniastores.com/collections/brooches',
+      url: 'https://omniastores.com/collections/omnia-brooches',
     },
     mid: {
       titleEn: 'Canary Yellow Butterfly Majlis Collection',
@@ -441,7 +441,7 @@ const RECOMMENDER_MAP: Record<
       metalEn: 'Matched Necklace, Earrings, Ring & Bracelet',
       metalAr: 'طقم متكامل (عقد + أقراط + خاتم + سوار)',
       priceRange: 'AED 1,500 – 2,200',
-      url: 'https://omniastores.com/collections/bridal-sets',
+      url: 'https://omniastores.com/collections/bridal-collection',
     },
   },
 };

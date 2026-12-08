@@ -43,7 +43,7 @@ export const GCC_BACKLINK_DICTIONARY: KeywordLinkMap[] = [
   },
   {
     keyword: 'emerald cut zircon',
-    url: 'https://omniastores.com/collections/emerald-zircon',
+    url: 'https://omniastores.com/collections/luxury-sets',
     anchorTitle: 'Emerald Cut Zircon Luxury Pieces at Omnia Stores',
   },
   {

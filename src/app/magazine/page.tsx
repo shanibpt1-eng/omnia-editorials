@@ -34,8 +34,8 @@ export default function MagazinePage() {
         name: 'Omnia Stores',
         url: 'https://omniastores.com',
         sameAs: [
-          'https://omniastores.com/collections/bridal-sets',
-          'https://omniastores.com/collections/brooches',
+          'https://omniastores.com/collections/bridal-collection',
+          'https://omniastores.com/collections/omnia-brooches',
           'https://omniastores.com/collections/chokers-collection',
           'https://omniastores.com/collections/necklaces',
         ],

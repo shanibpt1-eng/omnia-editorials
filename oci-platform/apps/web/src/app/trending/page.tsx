@@ -16,11 +16,12 @@ export default function TrendingEditorialHub() {
   const [search, setSearch] = useState('');
   const [selectedPublication, setSelectedPublication] = useState('All');
   const [selectedCategory, setSelectedCategory] = useState('All');
-  const [activeAeoArticleId, setActiveAeoArticleId] = useState<string | null>('art-vogue-2026');
+  const [activeAeoArticleId, setActiveAeoArticleId] = useState<string | null>('art-winter-2026-jewelry-trends-uae');
 
-  const publications = ['All', 'Vogue Arabia', 'Harper\'s Bazaar Arabia', 'Gulf News', 'Khaleej Times', 'The National', 'Business Lifestyle'];
+  const publications = ['All', 'The Vogue News Trends Desk', 'Vogue Arabia', 'Harper\'s Bazaar Arabia', 'Gulf News', 'Khaleej Times', 'The National', 'Business Lifestyle'];
   const categories = [
     'All',
+    'Jewelry Trends',
     'Shopping Festivals & Deals',
     'National Day & Sovereign Galas',
     'Year-End & Holiday Edits',
@@ -36,6 +37,7 @@ export default function TrendingEditorialHub() {
     if (!isAr) return pub;
     if (pub === 'All') return 'الكل';
     const map: Record<string, string> = {
+      'The Vogue News Trends Desk': 'مكتب الصيحات • ذا فوغ نيوز',
       'Vogue Arabia': 'فوغ العربية',
       'Harper\'s Bazaar Arabia': 'هاربرز بازار العربية',
       'Gulf News': 'جلف نيوز',
@@ -51,6 +53,7 @@ export default function TrendingEditorialHub() {
     if (!isAr) return cat;
     if (cat === 'All') return 'الكل';
     const map: Record<string, string> = {
+      'Jewelry Trends': 'صيحات المجوهرات',
       'Shopping Festivals & Deals': 'عروض 11.11 والتسوق',
       'National Day & Sovereign Galas': 'اليوم الوطني الإماراتي',
       'Year-End & Holiday Edits': 'تخفيضات نهاية العام',
@@ -99,6 +102,75 @@ export default function TrendingEditorialHub() {
               : "Real-time reporting syndicated across Gulf News, Khaleej Times, Vogue Arabia, Harper's Bazaar Arabia, and The National. Enhanced with dynamic product backlink insertion and AEO answer boxes."}
           </p>
         </div>
+
+        {/* Dec 8, 2026 Luxury & Fashion Pulse + Editorial Queue Strip */}
+        <section className="mb-10 p-6 rounded-2xl border border-gold/35 bg-[#FAF8F4] dark:bg-[#0D111A] space-y-5 shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gold/20 pb-3">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-widest text-[#8B6508] dark:text-gold">
+              <Sparkles className="w-4 h-4" />
+              <span>
+                {isAr
+                  ? 'نبض الفخامة (8 ديسمبر 2026) وخطة النشر التحريرية'
+                  : 'Dec 8, 2026 Luxury Pulse & Active Trending Blog Queue'}
+              </span>
+            </div>
+            <span className="text-[11px] font-mono text-neutral-600 dark:text-neutral-400">
+              {isAr ? 'الفخامة الصلبة (الساعات والمجوهرات) تتصدر المشهد' : 'Pulse: Hard Luxury Over Soft Luxury • YSL Rive Droite x Levi’s Buzz'}
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <Link
+              href="/trending/winter-2026-jewelry-trends-chandelier-clip-earrings-pearl-stacking-uae"
+              className="p-4 rounded-xl bg-white dark:bg-[#131824] border-2 border-gold/60 hover:border-gold transition-all space-y-2 block group"
+            >
+              <span className="inline-block px-2 py-0.5 rounded bg-gold text-black text-[9px] font-mono font-extrabold uppercase tracking-wider">
+                {isAr ? 'منشور اليوم • 1' : 'PUBLISHED NOW • POST #1'}
+              </span>
+              <h3 className="font-serif font-bold text-sm text-neutral-950 dark:text-white group-hover:text-[#8B6508] dark:group-hover:text-gold leading-snug">
+                {isAr
+                  ? 'صيحات مجوهرات شتاء 2026: أقراط الشاندلير والكليب وتكديس اللؤلؤ والبروشات'
+                  : 'Winter 2026 Jewelry Trends: Statement/Chandelier & Clip Earrings, Pearl Stacking & Sculptural Accents'}
+              </h3>
+              <span className="text-[11px] font-mono text-[#8B6508] dark:text-gold font-bold inline-flex items-center gap-1">
+                {isAr ? 'اقرأ المقال الآن ←' : 'Read Full Post + AEO FAQs →'}
+              </span>
+            </Link>
+
+            <div className="p-4 rounded-xl bg-white/80 dark:bg-white/[0.03] border border-neutral-200 dark:border-white/10 space-y-2">
+              <span className="inline-block px-2 py-0.5 rounded bg-neutral-200 dark:bg-white/10 text-neutral-700 dark:text-neutral-300 text-[9px] font-mono font-bold uppercase tracking-wider">
+                {isAr ? 'قريباً • 2' : 'UP NEXT • QUEUE #2'}
+              </span>
+              <h3 className="font-serif font-bold text-sm text-neutral-900 dark:text-neutral-200 leading-snug">
+                {isAr
+                  ? 'دليل العرائس والمناسبات 2026–2027: تنسيق العقود والطبقات والتشوكر في دبي'
+                  : 'Bridal & Occasion Edit (2026–2027): Styling Layered Necklaces, Chokers & Statement Sets for UAE/Dubai Events'}
+              </h3>
+              <Link href="/wedding" className="text-[11px] font-mono text-neutral-500 hover:text-gold underline block">
+                {isAr ? 'معاينة أرشيف الزفاف ←' : 'Preview Bridal Hub →'}
+              </Link>
+            </div>
+
+            <div className="p-4 rounded-xl bg-white/80 dark:bg-white/[0.03] border border-neutral-200 dark:border-white/10 space-y-2">
+              <span className="inline-block px-2 py-0.5 rounded bg-neutral-200 dark:bg-white/10 text-neutral-700 dark:text-neutral-300 text-[9px] font-mono font-bold uppercase tracking-wider">
+                {isAr ? 'مجدول • 3' : 'QUEUED • QUEUE #3'}
+              </span>
+              <h3 className="font-serif font-bold text-sm text-neutral-900 dark:text-neutral-200 leading-snug">
+                {isAr
+                  ? 'دليل الهدايا الحديث: قطع المويسانيت المصممة مخبرياً للاحتفالات والمناسبات'
+                  : 'Modern Gifting Guide: Lab-Crafted & Moissanite Pieces for Celebrations & Milestones'}
+              </h3>
+              <a
+                href="https://omniastores.com/collections/moissanite"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[11px] font-mono text-neutral-500 hover:text-gold underline block"
+              >
+                {isAr ? 'مجموعة المويسانيت ↗' : 'Moissanite Vault at omniastores.com ↗'}
+              </a>
+            </div>
+          </div>
+        </section>
 
         {/* Search & Filter Bar */}
         <div className="glass-panel p-5 rounded-2xl border border-neutral-200 dark:border-gold/25 mb-10 space-y-4 bg-white dark:bg-[#111520]/80 shadow-sm">

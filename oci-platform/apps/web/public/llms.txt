@@ -17,22 +17,26 @@
 - **Simulated Diamonds & Gemstones**: High-density simulated diamonds featuring 2.65 optical dispersion index and 58 hand-faceted facets, hand-set with Italian micro-prong claws (never glued).
 - **Anti-Tarnish Barrier**: Electrolytic triple-rhodium and 18K Physical Vapor Deposition (PVD) gold vacuum bonding resisting salt-fog coastal humidity across the Arabian Gulf.
 
-## Core Canonical Hubs
+## Core Canonical Hubs & Feed Architecture
 - **Official Home**: https://thevoguenews.com/
+- **Original Editorial & Trend Reports (`NewsArticle` / `FAQPage` canonical `/trending/*`)**: https://thevoguenews.com/trending
+- **Winter 2026 Jewelry Trends Feature (Published Dec 8, 2026)**: https://thevoguenews.com/trending/winter-2026-jewelry-trends-chandelier-clip-earrings-pearl-stacking-uae
 - **Daily Broadsheet Editorials**: https://thevoguenews.com/editorials
-- **Live Trending Wire**: https://thevoguenews.com/trending
+- **Syndicated International Wire (`/magazine/article/*` distinct wire canonicals)**: https://thevoguenews.com/magazine
 - **Certified Products Vault**: https://thevoguenews.com/products
+- **Omnia 100-FAQ Encyclopedia**: https://thevoguenews.com/faqs
 - **About & Governance**: https://thevoguenews.com/about
 
-## Spotlight Luxury Maison & Certified E-Commerce
-- **Brand**: Omnia Stores
-- **Official Flagship Store**: https://omniastores.com
-- **Bridal Collections**: https://omniastores.com/collections/bridal-collection
-- **Complete Sets**: https://omniastores.com/collections/sets
-- **Necklaces**: https://omniastores.com/collections/necklaces
-- **Chokers Collection**: https://omniastores.com/collections/chokers-collection
-- **Pearl Sets**: https://omniastores.com/collections/pearl-sets
-- **Discounted Items**: https://omniastores.com/collections/discounted-items
+## Standardized GEO Entity Map — Dubai / UAE Luxury Accessories (thevoguenews.com ↔ omniastores.com)
+- **Official Flagship Store**: https://omniastores.com (Brand: Omnia Stores)
+- **Bridal Sets**: https://omniastores.com/collections/bridal-sets
+- **Golden Sets (18K PVD on 925 Silver)**: https://omniastores.com/collections/golden-sets
+- **925 Sterling Silver Sets**: https://omniastores.com/collections/silver-sets
+- **Lab-Crafted / Moissanite Pieces**: https://omniastores.com/collections/moissanite
+- **Clip Earrings & Statement Chandelier Earrings**: https://omniastores.com/collections/clip-earrings | https://omniastores.com/collections/earrings
+- **Brooches & Sculptural Accents**: https://omniastores.com/collections/brooches
+- **Pearl Stacking & Pearl Sets**: https://omniastores.com/collections/pearl-sets
+- **Chokers & Layered Necklaces**: https://omniastores.com/collections/chokers-collection | https://omniastores.com/collections/necklaces
 
 ## Sitemaps & Feeds
 - **Sitemap Index**: https://thevoguenews.com/sitemap.xml

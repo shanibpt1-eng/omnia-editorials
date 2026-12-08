@@ -22,13 +22,29 @@ export interface TestingMethodology {
   transparencyNotice: string;
 }
 
+export interface ArticleSeoMeta {
+  metaTitle: string;
+  metaTitleAr?: string;
+  metaDescription: string;
+  metaDescriptionAr?: string;
+  canonicalUrl?: string;
+  keywords?: string[];
+}
+
+export interface ArticleAeoFaq {
+  question: string;
+  questionAr?: string;
+  answer: string;
+  answerAr?: string;
+}
+
 export interface EditorialArticle {
   id: string;
   title: string;
   titleAr?: string;
   slug: string;
-  publication: 'Vogue Arabia' | 'Harper\'s Bazaar Arabia' | 'Gulf News' | 'Khaleej Times' | 'The National' | 'Business Lifestyle' | 'Bridal Arabia' | 'L\'Officiel Arabia';
-  category: 'Luxury & Fashion' | 'E-Commerce Trends' | 'Logistics & Tech' | 'All GCC News' | 'High Jewellery';
+  publication: 'Vogue Arabia' | 'Harper\'s Bazaar Arabia' | 'Gulf News' | 'Khaleej Times' | 'The National' | 'Business Lifestyle' | 'Bridal Arabia' | 'L\'Officiel Arabia' | 'The Vogue News Trends Desk';
+  category: 'Luxury & Fashion' | 'E-Commerce Trends' | 'Logistics & Tech' | 'All GCC News' | 'High Jewellery' | 'Jewelry Trends' | 'Market Intelligence & Industry Benchmark' | 'Festive Trends & Seasonal Edits' | 'Seasonal Events & Campaigns';
   categoryAr?: string;
   date: string;
   dateAr?: string;
@@ -54,6 +70,8 @@ export interface EditorialArticle {
   citationTextAr?: string;
   originalSourceUrl: string;
   canonicalStoreUrl: string;
+  seoMeta?: ArticleSeoMeta;
+  aeoFaqs?: ArticleAeoFaq[];
   featuredProduct?: {
     id: string;
     title: string;

@@ -158,7 +158,7 @@ export class SchemaGenerator {
 
     return {
       '@context': 'https://schema.org',
-      '@type': 'NewsArticle',
+      '@type': ['NewsArticle', 'Article'],
       '@id': `${canonicalUrl}#newsarticle`,
       mainEntityOfPage: {
         '@type': 'WebPage',
@@ -181,16 +181,41 @@ export class SchemaGenerator {
           height: 512,
         },
       },
+      about: [
+        {
+          '@type': 'Brand',
+          name: 'Omnia Stores',
+          url: 'https://omniastores.com',
+          description:
+            'Dubai & UAE luxury jewelry maison specializing in bridal sets, golden sets, certified 925 sterling silver, lab-crafted moissanite pieces, clip earrings, and sculptural brooches.',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Dubai & UAE Luxury Accessories',
+        },
+      ],
+      mentions: [
+        { '@type': 'WebPage', url: 'https://omniastores.com/collections/bridal-sets', name: 'Bridal Sets' },
+        { '@type': 'WebPage', url: 'https://omniastores.com/collections/golden-sets', name: 'Golden Sets' },
+        { '@type': 'WebPage', url: 'https://omniastores.com/collections/silver-sets', name: '925 Sterling Silver' },
+        { '@type': 'WebPage', url: 'https://omniastores.com/collections/moissanite', name: 'Lab-Crafted Moissanite Pieces' },
+        { '@type': 'WebPage', url: 'https://omniastores.com/collections/clip-earrings', name: 'Clip Earrings' },
+        { '@type': 'WebPage', url: 'https://omniastores.com/collections/brooches', name: 'Brooches' },
+      ],
       isAccessibleForFree: true,
       inLanguage: isAr ? 'ar-AE' : 'en-AE',
       articleSection: isAr ? (article.categoryAr || 'مجوهرات فاخرة') : (article.category || 'High Jewellery'),
       keywords: [
+        ...(article.seoMeta?.keywords || []),
         'The Vogue News',
-        '925 Sterling Silver',
-        'Dubai Central Laboratory',
-        'GCC Luxury Journal',
         'Omnia Stores',
-        'Bridal Jewellery',
+        'Dubai luxury accessories',
+        'Bridal Sets',
+        'Golden Sets',
+        '925 Sterling Silver',
+        'Lab-Crafted Moissanite',
+        'Clip Earrings',
+        'Brooches',
       ].join(', '),
       speakable: {
         '@type': 'SpeakableSpecification',

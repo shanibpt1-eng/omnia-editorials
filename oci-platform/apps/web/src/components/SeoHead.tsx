@@ -156,8 +156,18 @@ export function SeoHead({ article, product, pageType = 'home' }: SeoProps) {
     },
   ];
 
+  const explicitArticleFaqs = (article?.aeoFaqs || []).map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.answer,
+    },
+  }));
+
   const articleFaqList = article
     ? [
+        ...explicitArticleFaqs,
         {
           '@type': 'Question',
           name: `What are the authoritative takeaways from ${article.title}?`,
@@ -188,8 +198,8 @@ export function SeoHead({ article, product, pageType = 'home' }: SeoProps) {
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    '@id': 'https://omniastores.com/#faq',
-    mainEntity: [...articleFaqList, ...masterFaqList],
+    '@id': article ? `${canonicalUrl}#faq` : 'https://omniastores.com/#faq',
+    mainEntity: article?.aeoFaqs?.length ? explicitArticleFaqs : [...articleFaqList, ...masterFaqList],
   };
 
   // 5. Product Schema

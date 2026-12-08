@@ -31,11 +31,13 @@ interface PortalArticleReaderProps {
 const OMNIA_BACKLINK_PORTALS = [
   { label: 'Omnia Stores Flagship', labelAr: 'متجر أمنية الرسمي', href: 'https://omniastores.com/', tag: 'OFFICIAL' },
   { label: 'Bridal Jewellery Sets', labelAr: 'أطقم العرائس', href: 'https://omniastores.com/collections/bridal-sets', tag: 'BRIDAL' },
-  { label: 'Signature 925 Brooches', labelAr: 'بروشات عيار 925', href: 'https://omniastores.com/collections/brooches', tag: 'BROOCHES' },
+  { label: '18K Golden Sets', labelAr: 'الأطقم الذهبية', href: 'https://omniastores.com/collections/golden-sets', tag: 'GOLDEN SETS' },
+  { label: '925 Sterling Silver Sets', labelAr: 'فضة عيار 925', href: 'https://omniastores.com/collections/silver-sets', tag: '925 SILVER' },
+  { label: 'Lab-Crafted Moissanite', labelAr: 'المويسانيت الفاخر', href: 'https://omniastores.com/collections/moissanite', tag: 'MOISSANITE' },
+  { label: 'Clip & Chandelier Earrings', labelAr: 'أقراط الكليب والشاندلير', href: 'https://omniastores.com/collections/clip-earrings', tag: 'EARRINGS' },
+  { label: 'Sculptural 925 Brooches', labelAr: 'بروشات عيار 925', href: 'https://omniastores.com/collections/brooches', tag: 'BROOCHES' },
+  { label: 'Pearl Stacking Suites', labelAr: 'أطقم اللؤلؤ', href: 'https://omniastores.com/collections/pearl-sets', tag: 'PEARLS' },
   { label: 'Imperial Pearl Chokers', labelAr: 'أطواق التشوكر', href: 'https://omniastores.com/collections/chokers-collection', tag: 'CHOKERS' },
-  { label: '5A Diamond Necklaces', labelAr: 'عقود الألماس', href: 'https://omniastores.com/collections/necklaces', tag: 'NECKLACES' },
-  { label: 'Drop Earrings & Studs', labelAr: 'الأقراط الفاخرة', href: 'https://omniastores.com/collections/earrings', tag: 'EARRINGS' },
-  { label: 'GRA Moissanite Rings', labelAr: 'خواتم السوليتير', href: 'https://omniastores.com/collections/rings', tag: 'RINGS' },
   { label: 'VIP Archive Offers', labelAr: 'عروض VIP', href: 'https://omniastores.com/collections/discounted-items', tag: '15% OFF' },
 ];
 

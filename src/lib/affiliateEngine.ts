@@ -31,27 +31,34 @@ export function generateAffiliateUrl({
  * 2. Keyword Mapping Registry for Automatic Article Parsing
  */
 export const GCC_KEYWORD_MAP: Record<string, string> = {
-  // User Core High-Intent Keywords
-  "Oud Perfume": "https://omniastores.com/collections/oud",
-  "Gold Necklace": "https://omniastores.com/collections/gold-jewelry",
-  "Dubai Luxury Retail": "https://omniastores.com/trending",
-  "High Jewelry": "https://omniastores.com/collections/jewelry",
-
-  // Core GCC Store Collections
-  "Bridal Sets": "https://omniastores.com/collections/silver-sets",
-  "bridal suites": "https://omniastores.com/collections/silver-sets",
+  // Standardized GEO Dubai/UAE Luxury Accessory Entities
+  "bridal sets": "https://omniastores.com/collections/bridal-sets",
+  "Bridal Sets": "https://omniastores.com/collections/bridal-sets",
+  "bridal suites": "https://omniastores.com/collections/bridal-collection",
+  "golden sets": "https://omniastores.com/collections/golden-sets",
+  "Gold Necklace": "https://omniastores.com/collections/golden-sets",
   "925 Sterling Silver": "https://omniastores.com/collections/silver-sets",
   "925 silver": "https://omniastores.com/collections/silver-sets",
-  "Simulated Diamonds": "https://omniastores.com/collections/luxury-sets",
+  "moissanite": "https://omniastores.com/collections/moissanite",
+  "lab-crafted": "https://omniastores.com/collections/moissanite",
+  "clip earrings": "https://omniastores.com/collections/clip-earrings",
+  "statement earrings": "https://omniastores.com/collections/earrings",
+  "chandelier earrings": "https://omniastores.com/collections/earrings",
+  "brooches": "https://omniastores.com/collections/brooches",
+  "Omnia Brooches": "https://omniastores.com/collections/omnia-brooches",
+  "pearl stacking": "https://omniastores.com/collections/pearl-sets",
   "Pearl Jewellery": "https://omniastores.com/collections/pearl-sets",
   "pearl suites": "https://omniastores.com/collections/pearl-sets",
-  "Tennis Bracelets": "https://omniastores.com/collections/tennis-bracelet",
+  "Simulated Diamonds": "https://omniastores.com/collections/simulated-diamonds",
+  "Tennis Bracelets": "https://omniastores.com/collections/tennis-collection",
   "tennis jewellery": "https://omniastores.com/collections/tennis-bracelet",
   "Chokers Collection": "https://omniastores.com/collections/chokers-collection",
   "royal chokers": "https://omniastores.com/collections/chokers-collection",
+  "layered necklaces": "https://omniastores.com/collections/necklaces",
   "Long Chain Sets": "https://omniastores.com/collections/long-chain-sets",
-  "Omnia Brooches": "https://omniastores.com/collections/omnia-brooches",
   "Hair Accessories": "https://omniastores.com/collections/hair-accessories",
+  "Dubai Luxury Retail": "https://omniastores.com/trending",
+  "High Jewelry": "https://omniastores.com/collections/all",
 };
 
 /**

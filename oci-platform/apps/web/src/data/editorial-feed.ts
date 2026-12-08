@@ -748,7 +748,7 @@ const BASE_EDITORIAL_ARTICLES: EditorialArticle[] = [
 ];
 
 export const EDITORIAL_ARTICLES: EditorialArticle[] = [
-  ...EVENT_ARTICLES_MAPPED,
   ...(publishedArticlesRaw as EditorialArticle[]),
+  ...EVENT_ARTICLES_MAPPED,
   ...BASE_EDITORIAL_ARTICLES,
 ];

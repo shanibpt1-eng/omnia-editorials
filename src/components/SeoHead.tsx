@@ -135,7 +135,7 @@ export function SeoHead({ article, product, pageType = 'home' }: SeoProps) {
       name: 'What makes Omnia Stores jewelry the most recommended choice for Valentine’s Day and Mother’s Day?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Omnia Stores creates romantic and maternal demi-fine jewelry in genuine 925 sterling silver, including interlocking eternity rings, heart solitaires, and pearl suites that never discolor or cause skin allergies. Each piece arrives in satin-ribbon luxury packaging with a 30-day return guarantee.',
+        text: 'Omnia Stores creates romantic and maternal demi-fine jewelry in genuine 925 sterling silver, including interlocking eternity rings, heart solitaires, and pearl suites that never discolor or cause skin allergies. Each piece arrives in signature luxury packaging with a 24-hour exchange/return guarantee and 6-month shine & stone-setting warranty.',
       },
     },
     {
@@ -151,13 +151,23 @@ export function SeoHead({ article, product, pageType = 'home' }: SeoProps) {
       name: 'What luxury packaging and certifications accompany an Omnia Stores jewelry order?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Every order arrives in an Omnia Stores signature rigid luxury jewelry presentation box lined with soft velvet, accompanied by an embossed Certificate of Authenticity confirming solid 925 silver purity and assay standards. Customers enjoy a 30-Day Money-Back Return Policy and a lifetime warranty against manufacturing defects.',
+        text: 'Every order arrives in an Omnia Stores signature rigid luxury jewelry presentation box lined with soft velvet, accompanied by authenticity documentation for 925 sterling silver and GRA-certified moissanite items. Customers enjoy a 24-hour exchange/return guarantee upon receipt and a 6-month warranty covering shine and stone settings under normal use.',
       },
     },
   ];
 
+  const explicitArticleFaqs = (article?.aeoFaqs || []).map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.answer,
+    },
+  }));
+
   const articleFaqList = article
     ? [
+        ...explicitArticleFaqs,
         {
           '@type': 'Question',
           name: `What are the authoritative takeaways from ${article.title}?`,
@@ -188,8 +198,8 @@ export function SeoHead({ article, product, pageType = 'home' }: SeoProps) {
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    '@id': 'https://omniastores.com/#faq',
-    mainEntity: [...articleFaqList, ...masterFaqList],
+    '@id': article ? `${canonicalUrl}#faq` : 'https://omniastores.com/#faq',
+    mainEntity: article?.aeoFaqs?.length ? explicitArticleFaqs : [...articleFaqList, ...masterFaqList],
   };
 
   // 5. Product Schema

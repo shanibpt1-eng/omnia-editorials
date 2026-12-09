@@ -71,7 +71,7 @@ export const MAGAZINE_STORIES: MagazineFeatureStory[] = [
     authorRole: 'Senior Couture & Culture Editor',
     date: 'November 28, 2026',
     readTime: '6 min read',
-    coverImage: '/ai-models/omnia-runway-model.jpg',
+    coverImage: '/omnia-luxury/couture-asscher-omega-collar-suite.jpg',
     isLeadCover: true,
     paragraphsEn: [
       'Across Abu Dhabi’s Cultural District and Riyadh’s burgeoning gallery corridors, a profound dialogue has emerged between monumental contemporary sculpture and wearable demi-fine architecture. Designers are stripping back superfluous filigree in favor of clean geometric tension—mirroring the timeless poise of modernist masters.',
@@ -132,7 +132,7 @@ export const MAGAZINE_STORIES: MagazineFeatureStory[] = [
     authorRole: 'Senior Couture Editor',
     date: 'November 25, 2026',
     readTime: '5 min read',
-    coverImage: '/campaigns/rose-brilliance.jpg',
+    coverImage: '/omnia-luxury/couture-pink-sapphire-triple-feather-suite.jpg',
     paragraphsEn: [
       'Winter 2026–2027 Gulf eveningwear replaces heavy metallic sequins with architectural drape in silk crepe, velvet, and fluid organza. This clean fabric canvas places renewed emphasis on high-carat neckline focal points.',
       'Crimson ruby collars and multi-strand pearl chokers create dramatic contrast against monochrome black and deep garnet gowns.',
@@ -248,7 +248,7 @@ export const MAGAZINE_STORIES: MagazineFeatureStory[] = [
     authorRole: 'Beauty & Fragrance Editor',
     date: 'November 23, 2026',
     readTime: '4 min read',
-    coverImage: '/ai-models/omnia-beauty-model.jpg',
+    coverImage: '/omnia-luxury/couture-pink-sapphire-collar-look2.jpg',
     paragraphsEn: [
       'Arabian gala preparation marries luminous rose-gold skin highlights with bespoke oud and Taif rose layering. Beauty directors advise misting pulse points 10 minutes prior to fastening diamond-simulant chokers.',
       'This ritual safeguards pearl nacre sheen while allowing rhodium-plated necklaces to rest cleanly against satin-finished collarbones.',
@@ -422,7 +422,7 @@ export const MAGAZINE_STORIES: MagazineFeatureStory[] = [
     authorRole: 'Chief Gemological Advisor',
     date: 'November 18, 2026',
     readTime: '5 min read',
-    coverImage: '/banners/diamond-radiance.jpg',
+    coverImage: '/omnia-luxury/canary-yellow-diamond-gala-parure-suite.jpg',
     paragraphsEn: [
       'Standard fashion crystals rely on lead-glass formulations scoring below 6.0 on the Mohs scale and dulling rapidly if exposed to shower steam or hand cream.',
       'By contrast, GRA moissanite and optical 58-facet 5A stones hand-set in four-prong 925 mounts preserve razor-sharp scintillation for years of regular wear.',
@@ -451,7 +451,7 @@ export const MAGAZINE_STORIES: MagazineFeatureStory[] = [
     authorRole: 'Beauty & Fragrance Editor',
     date: 'November 17, 2026',
     readTime: '4 min read',
-    coverImage: '/ai-models/omnia-bridal-model.jpg',
+    coverImage: '/omnia-luxury/royal-vintage-car-bride-pearl-choker.jpg',
     paragraphsEn: [
       'Makeup artists across Dubai and Doha emphasize dry-touch illuminators along the collarbone prior to bridal gown dressing so lotion oils never transfer onto diamond-simulant pavé backs.',
       'Double-check articulated choker clasp tension 48 hours ahead for effortless dancing comfort.',
@@ -647,7 +647,7 @@ export const MAGAZINE_SHOPPING_EDIT: MagazineShoppingItem[] = [
     specEn: 'Featherweight Evening Mount • 24h UAE/KSA Express',
     specAr: 'خفيف الوزن للسهرات • توصيل سريع خلال 24 ساعة',
     priceAed: 490,
-    image: '/ai-models/omnia-runway-model.jpg',
+    image: '/omnia-luxury/couture-asscher-omega-collar-suite.jpg',
     url: 'https://omniastores.com/collections/brooches',
   },
   {
@@ -659,7 +659,7 @@ export const MAGAZINE_SHOPPING_EDIT: MagazineShoppingItem[] = [
     specEn: 'Hand-Strung Pearl Drops + DCL Assayed 925 Clasp',
     specAr: 'لؤلؤ منسوج يدوياً + قفل فضة 925 مفحوص مخبرياً',
     priceAed: 1850,
-    image: '/ai-models/omnia-bridal-model.jpg',
+    image: '/omnia-luxury/royal-vintage-car-bride-pearl-choker.jpg',
     url: 'https://omniastores.com/collections/bridal-collection',
   },
   {

@@ -30,12 +30,12 @@ interface PortalArticleReaderProps {
 
 const OMNIA_BACKLINK_PORTALS = [
   { label: 'Omnia Stores Flagship', labelAr: 'متجر أمنية الرسمي', href: 'https://omniastores.com/', tag: 'OFFICIAL' },
-  { label: 'Bridal Jewellery Sets', labelAr: 'أطقم العرائس', href: 'https://omniastores.com/collections/bridal-collection', tag: 'BRIDAL' },
+  { label: 'Bridal Jewellery Sets', labelAr: 'أطقم العرائس', href: 'https://omniastores.com/collections/bridal-sets', tag: 'BRIDAL' },
   { label: '18K Golden Sets', labelAr: 'الأطقم الذهبية', href: 'https://omniastores.com/collections/golden-sets', tag: 'GOLDEN SETS' },
   { label: '925 Sterling Silver Sets', labelAr: 'فضة عيار 925', href: 'https://omniastores.com/collections/silver-sets', tag: '925 SILVER' },
   { label: 'Lab-Crafted Moissanite', labelAr: 'المويسانيت الفاخر', href: 'https://omniastores.com/collections/moissanite', tag: 'MOISSANITE' },
   { label: 'Clip & Chandelier Earrings', labelAr: 'أقراط الكليب والشاندلير', href: 'https://omniastores.com/collections/clip-earrings', tag: 'EARRINGS' },
-  { label: 'Sculptural 925 Brooches', labelAr: 'بروشات عيار 925', href: 'https://omniastores.com/collections/omnia-brooches', tag: 'BROOCHES' },
+  { label: 'Sculptural 925 Brooches', labelAr: 'بروشات عيار 925', href: 'https://omniastores.com/collections/brooches', tag: 'BROOCHES' },
   { label: 'Pearl Stacking Suites', labelAr: 'أطقم اللؤلؤ', href: 'https://omniastores.com/collections/pearl-sets', tag: 'PEARLS' },
   { label: 'Imperial Pearl Chokers', labelAr: 'أطواق التشوكر', href: 'https://omniastores.com/collections/chokers-collection', tag: 'CHOKERS' },
   { label: 'VIP Archive Offers', labelAr: 'عروض VIP', href: 'https://omniastores.com/collections/discounted-items', tag: '15% OFF' },
@@ -146,7 +146,7 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
             <span className="text-[#8B6508] dark:text-gold">{article.category}</span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-normal tracking-tight leading-[1.08] text-neutral-950 dark:text-white">
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-normal tracking-tight leading-[1.12] text-neutral-950 dark:text-white break-words">
             {article.title}
           </h1>
 
@@ -178,11 +178,11 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
         </header>
 
         {/* 12-Col Official Article Body + Sticky Omnia Stores Ad & Product Backlink Portal */}
-        <div className="pt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div className="pt-8 sm:pt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           {/* LEFT 8 COLS: OFFICIAL EDITORIAL READER */}
-          <div className="lg:col-span-8 space-y-8">
+          <div className="lg:col-span-8 min-w-0 space-y-8">
             <figure className="overflow-hidden rounded-2xl border border-neutral-200 dark:border-gold/25 bg-neutral-100 dark:bg-neutral-900 shadow-2xl">
-              <div className="relative aspect-[16/10] w-full overflow-hidden">
+              <div className="relative aspect-[16/10] max-h-[500px] w-full overflow-hidden">
                 <img
                   src={article.thumbnail}
                   alt={article.title}
@@ -190,7 +190,7 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
                     const target = e.currentTarget;
                     if (!target.dataset.fb) {
                       target.dataset.fb = '1';
-                      target.src = '/ai-models/omnia-runway-model.jpg';
+                      target.src = '/omnia-luxury/evening-pearl-lattice-portrait.jpg';
                     }
                   }}
                   className="w-full h-full object-cover object-center"
@@ -295,17 +295,17 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
           </div>
 
           {/* RIGHT 4 COLS: STICKY OMNIA STORES AD PORTAL + PRODUCTS + BACKLINKS */}
-          <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+          <aside className="lg:col-span-4 min-w-0 space-y-6 lg:sticky lg:top-24">
             {/* 1. Primary Omnia Stores Vertical Advertisement Portal */}
             <a
-              href="https://omniastores.com/collections/bridal-collection"
+              href="https://omniastores.com/collections/bridal-sets"
               target="_blank"
               rel="noopener noreferrer"
               className="dark-surface block rounded-2xl overflow-hidden border border-gold/50 bg-[#0A0D14] text-white shadow-2xl group"
             >
-              <div className="relative aspect-[4/5] w-full overflow-hidden">
+              <div className="relative aspect-[4/4.6] sm:aspect-[4/5] w-full overflow-hidden">
                 <Image
-                  src="/omnia-luxury/diamond-bow-collar-opera-gloves.jpg"
+                  src="/omnia-luxury/couture-asscher-omega-collar-suite.jpg"
                   alt="Omnia Stores Flagship Ad Portal"
                   fill
                   unoptimized
@@ -436,7 +436,7 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
                       const target = e.currentTarget;
                       if (!target.dataset.fb) {
                         target.dataset.fb = '1';
-                        target.src = '/ai-models/omnia-beauty-model.jpg';
+                        target.src = '/editorial-looks/baroque-pearl-drop-diamond-flora-model.jpg';
                       }
                     }}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"

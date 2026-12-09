@@ -52,7 +52,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.vogue.com/feed/rss',
     defaultCategory: 'Fashion',
     defaultPillar: 'fashion',
-    fallbackImages: ['/ai-models/omnia-runway-model.jpg', '/press/luxury-style-middle-east-aug2026.jpg'],
+    fallbackImages: ['/omnia-luxury/couture-asscher-omega-collar-suite.jpg', '/omnia-luxury/couture-pink-sapphire-collar-look2.jpg'],
   },
   {
     slug: 't-magazine',
@@ -62,7 +62,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://rss.nytimes.com/services/xml/rss/nyt/TMagazine.xml',
     defaultCategory: 'Style & Design',
     defaultPillar: 'culture',
-    fallbackImages: ['/press/style-journal-global-dec2026.jpg', '/campaigns/rose-brilliance.jpg'],
+    fallbackImages: ['/omnia-luxury/royal-vintage-car-bride-pearl-choker.jpg', '/omnia-luxury/evening-pearl-lattice-portrait.jpg'],
   },
   {
     slug: 'harpers-bazaar',
@@ -72,7 +72,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.harpersbazaar.com/rss/all.xml/',
     defaultCategory: 'Fashion & Luxury',
     defaultPillar: 'jewellery',
-    fallbackImages: ['/ai-luxury/royal-empress-vogue-model.jpg', '/campaigns/emerald-prestige.jpg'],
+    fallbackImages: ['/omnia-luxury/canary-yellow-diamond-gala-parure-suite.jpg', '/omnia-luxury/couture-emerald-fringe-chevron-suite.jpg'],
   },
   {
     slug: 'robb-report',
@@ -82,7 +82,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://robbreport.com/feed/',
     defaultCategory: 'Ultra Luxury',
     defaultPillar: 'watches',
-    fallbackImages: ['/campaigns/golden-nocturne.jpg', '/press/golden-luxe-middle-east-cover-oct2026.jpg'],
+    fallbackImages: ['/omnia-luxury/couture-pink-sapphire-triple-feather-suite.jpg', '/omnia-luxury/couture-pear-fringe-chandelier-parure.jpg'],
   },
   {
     slug: 'vanity-fair',
@@ -92,7 +92,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.vanityfair.com/feed/rss',
     defaultCategory: 'Arts & Culture',
     defaultPillar: 'culture',
-    fallbackImages: ['/press/the-global-ledger-omnia-story-oct2026.jpg', '/press/gulf-traveller-luxury-edit-sept2026.jpg'],
+    fallbackImages: ['/omnia-luxury/arctic-quill-marquise-diamond-parure.jpg', '/omnia-luxury/sapphire-serpent-blazer-suite.jpg'],
   },
   {
     slug: 'architectural-digest',
@@ -102,7 +102,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.architecturaldigest.com/feed/rss',
     defaultCategory: 'Living & Design',
     defaultPillar: 'living',
-    fallbackImages: ['/campaigns/golden-lumiere.jpg', '/campaigns/turquoise-radiance.jpg'],
+    fallbackImages: ['/omnia-luxury/ruby-emerald-cut-collar-gala.jpg', '/omnia-luxury/lace-parasol-pearl-drop-bride.jpg'],
   },
   {
     slug: 'new-yorker',
@@ -112,7 +112,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.newyorker.com/feed/culture',
     defaultCategory: 'Arts & Letters',
     defaultPillar: 'culture',
-    fallbackImages: ['/press/the-pearl-edit-omnia-stores.jpg', '/press/inside-luxury-bridal-sets-feature.jpg'],
+    fallbackImages: ['/omnia-luxury/bridal-veil-double-pearl-bow-suite.jpg', '/omnia-luxury/ivory-parasol-pearl-sunburst-suite.jpg'],
   },
   {
     slug: 'allure',
@@ -122,7 +122,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.allure.com/feed/rss',
     defaultCategory: 'Beauty',
     defaultPillar: 'beauty',
-    fallbackImages: ['/ai-models/omnia-beauty-model.jpg', '/campaigns/pearl-bloom.jpg'],
+    fallbackImages: ['/omnia-luxury/parisian-veil-leather-opera-choker.jpg', '/omnia-luxury/coastal-pearl-lattice-tassel-collar.jpg'],
   },
   {
     slug: 'glamour',
@@ -132,7 +132,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.glamour.com/feed/rss',
     defaultCategory: 'Style & Beauty',
     defaultPillar: 'beauty',
-    fallbackImages: ['/banners/romantic-florals-and-jewel-tones.jpg', '/banners/pink-radiance.jpg'],
+    fallbackImages: ['/omnia-luxury/couture-riviera-solitaire-lariat-set.jpg', '/omnia-luxury/couture-triple-tier-emerald-tennis-suite.jpg'],
   },
   {
     slug: 'gq',
@@ -142,7 +142,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.gq.com/feed/rss',
     defaultCategory: 'Menswear & Watches',
     defaultPillar: 'watches',
-    fallbackImages: ['/press/business-lifestyle-march2026.jpg', '/banners/sapphire-evenings.jpg'],
+    fallbackImages: ['/omnia-luxury/couture-marquise-emerald-floral-parure.jpg', '/omnia-luxury/couture-multicolor-floral-parure.jpg'],
   },
   {
     slug: 'esquire',
@@ -152,7 +152,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.esquire.com/rss/all.xml/',
     defaultCategory: 'Menswear & Culture',
     defaultPillar: 'watches',
-    fallbackImages: ['/banners/midnight-nocturne-couture.jpg', '/campaigns/01_timeless-elegance.png'],
+    fallbackImages: ['/editorial-looks/baroque-pearl-drop-diamond-flora-model.jpg', '/editorial-looks/ruby-gala-marquise-diamond-suite.jpg'],
   },
   {
     slug: 'town-and-country',
@@ -162,7 +162,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.townandcountrymag.com/rss/all.xml/',
     defaultCategory: 'Culture & Jewels',
     defaultPillar: 'jewellery',
-    fallbackImages: ['/ai-models/omnia-bridal-model.jpg', '/press/wedding-luxe-arabia-nov2026.jpg'],
+    fallbackImages: ['/editorial-looks/imperial-emerald-pearl-choker.jpg', '/editorial-looks/canary-butterfly-pendant-model.jpg'],
   },
   {
     slug: 'elle',
@@ -172,7 +172,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.elle.com/rss/all.xml/',
     defaultCategory: 'Runway & Style',
     defaultPillar: 'runway',
-    fallbackImages: ['/banners/pearl-revival.jpg', '/campaigns/sapphire-signature.jpg'],
+    fallbackImages: ['/omnia-luxury/paraiba-emerald-cocktail-rings-hand.jpg', '/omnia-luxury/gold-sakura-floral-studs.jpg'],
   },
   {
     slug: 'house-beautiful',
@@ -182,7 +182,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.housebeautiful.com/rss/all.xml/',
     defaultCategory: 'Interiors & Living',
     defaultPillar: 'living',
-    fallbackImages: ['/press/omnia-stores-guide-bridal-gifting.jpg', '/banners/how-to-wear-statement-sets.jpg'],
+    fallbackImages: ['/omnia-luxury/holiday-crimson-gift-box-tennis-hearts.jpg', '/omnia-luxury/holiday-omnia-velvet-bags-centerpiece.jpg'],
   },
   {
     slug: 'hypebeast',
@@ -192,7 +192,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://hypebeast.com/feed',
     defaultCategory: 'Street Luxury',
     defaultPillar: 'fashion',
-    fallbackImages: ['/campaigns/ruby-statements-editorial.jpg', '/banners/the-colour-gem-edit.jpg'],
+    fallbackImages: ['/omnia-luxury/couture-asscher-omega-collar-suite.jpg', '/omnia-luxury/couture-pink-sapphire-collar-look2.jpg'],
   },
 
   // 10 TOP BRANDED GLOBAL & REGIONAL NEWS CHANNELS
@@ -204,7 +204,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml',
     defaultCategory: 'Global Style Desk',
     defaultPillar: 'fashion',
-    fallbackImages: ['/press/inside-the-bridal-collection-july2026.jpg', '/campaigns/02_classic-brilliance.png'],
+    fallbackImages: ['/omnia-luxury/royal-vintage-car-bride-pearl-choker.jpg', '/omnia-luxury/evening-pearl-lattice-portrait.jpg'],
   },
   {
     slug: 'bbc-culture',
@@ -214,7 +214,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml',
     defaultCategory: 'World Arts Desk',
     defaultPillar: 'culture',
-    fallbackImages: ['/campaigns/03_royal-allure.png', '/campaigns/05_colours-of-grace.png'],
+    fallbackImages: ['/omnia-luxury/canary-yellow-diamond-gala-parure-suite.jpg', '/omnia-luxury/couture-emerald-fringe-chevron-suite.jpg'],
   },
   {
     slug: 'bbc-world',
@@ -224,7 +224,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://feeds.bbci.co.uk/news/world/rss.xml',
     defaultCategory: 'Global Headlines',
     defaultPillar: 'business',
-    fallbackImages: ['/press/gulf-news-expansion-oct2026.jpg', '/campaigns/06_modern-romance.png'],
+    fallbackImages: ['/omnia-luxury/couture-pink-sapphire-triple-feather-suite.jpg', '/omnia-luxury/couture-pear-fringe-chandelier-parure.jpg'],
   },
   {
     slug: 'guardian-fashion',
@@ -234,7 +234,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.theguardian.com/fashion/rss',
     defaultCategory: 'Runway Report',
     defaultPillar: 'runway',
-    fallbackImages: ['/campaigns/08_floral-charm.png', '/campaigns/09_regal-rubies.png'],
+    fallbackImages: ['/omnia-luxury/arctic-quill-marquise-diamond-parure.jpg', '/omnia-luxury/sapphire-serpent-blazer-suite.jpg'],
   },
   {
     slug: 'guardian-culture',
@@ -244,7 +244,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.theguardian.com/culture/rss',
     defaultCategory: 'Culture Dispatch',
     defaultPillar: 'culture',
-    fallbackImages: ['/campaigns/10_emerald-grandeur.png', '/campaigns/11_pearl-revival.png'],
+    fallbackImages: ['/omnia-luxury/ruby-emerald-cut-collar-gala.jpg', '/omnia-luxury/lace-parasol-pearl-drop-bride.jpg'],
   },
   {
     slug: 'wwd',
@@ -254,12 +254,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://wwd.com/feed/',
     defaultCategory: 'Fashion Industry',
     defaultPillar: 'business',
-    fallbackImages: [
-      '/press/gulf-business-expansion-oct2026.jpg',
-      '/ai-luxury/starlight-marquise-droplets-macro.jpg',
-      '/banners/diamond-radiance.jpg',
-      '/press/brand-milestone-report-jan2027.jpg',
-    ],
+    fallbackImages: ['/omnia-luxury/bridal-veil-double-pearl-bow-suite.jpg', '/omnia-luxury/ivory-parasol-pearl-sunburst-suite.jpg'],
   },
   {
     slug: 'arabian-business',
@@ -269,12 +264,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.arabianbusiness.com/feed',
     defaultCategory: 'GCC Luxury Markets',
     defaultPillar: 'business',
-    fallbackImages: [
-      '/events/main-event-luxury-gala.jpg',
-      '/events/uae-national-day-celebrate-in-style.jpg',
-      '/events/new-year-sale-2027-event.jpg',
-      '/events/ramadan-sale-festive-event.jpg',
-    ],
+    fallbackImages: ['/omnia-luxury/parisian-veil-leather-opera-choker.jpg', '/omnia-luxury/coastal-pearl-lattice-tassel-collar.jpg'],
   },
   {
     slug: 'luxury-daily',
@@ -284,7 +274,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.luxurydaily.com/feed/',
     defaultCategory: 'Luxury Trade Wire',
     defaultPillar: 'business',
-    fallbackImages: ['/campaigns/azure-pendant-edit.jpg', '/campaigns/cobalt-couture.jpg'],
+    fallbackImages: ['/omnia-luxury/couture-riviera-solitaire-lariat-set.jpg', '/omnia-luxury/couture-triple-tier-emerald-tennis-suite.jpg'],
   },
   {
     slug: 'cnbc-retail',
@@ -294,12 +284,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000116',
     defaultCategory: 'Retail Markets',
     defaultPillar: 'business',
-    fallbackImages: [
-      '/banners/ruby-evenings.jpg',
-      '/banners/sapphire-allure.jpg',
-      '/banners/classic-jewel-tones-for-evening-glamour.jpg',
-      '/banners/the-occasionwear-edit.jpg',
-    ],
+    fallbackImages: ['/omnia-luxury/couture-marquise-emerald-floral-parure.jpg', '/omnia-luxury/couture-multicolor-floral-parure.jpg'],
   },
   {
     slug: 'aljazeera-world',
@@ -309,12 +294,7 @@ export const FEED_SOURCES: FeedSourceConfig[] = [
     url: 'https://www.aljazeera.com/xml/rss/all.xml',
     defaultCategory: 'International Desk',
     defaultPillar: 'culture',
-    fallbackImages: [
-      '/press/gulf-news-business-june2026.jpg',
-      '/press/bridal-arabia-cover-april2026.jpg',
-      '/press/bridal-grace-arabia-cover-2026.jpg',
-      '/campaigns/12_sapphire-sophistication.png',
-    ],
+    fallbackImages: ['/editorial-looks/baroque-pearl-drop-diamond-flora-model.jpg', '/editorial-looks/ruby-gala-marquise-diamond-suite.jpg'],
   },
 ];
 
@@ -564,12 +544,12 @@ export async function getAggregatedMagazineWire(options?: {
 
   let combinedItems = interleaved;
   const FALLBACK_THUMBS = [
-    '/ai-models/omnia-runway-model.jpg',
-    '/ai-models/omnia-bridal-model.jpg',
-    '/ai-models/omnia-beauty-model.jpg',
-    '/ai-luxury/royal-empress-vogue-model.jpg',
-    '/ai-luxury/starlight-marquise-droplets-macro.jpg',
-    '/press/omnia-fouad-founder-spread.png',
+    '/omnia-luxury/couture-asscher-omega-collar-suite.jpg',
+    '/omnia-luxury/royal-vintage-car-bride-pearl-choker.jpg',
+    '/omnia-luxury/evening-pearl-lattice-portrait.jpg',
+    '/omnia-luxury/couture-pink-sapphire-collar-look2.jpg',
+    '/omnia-luxury/canary-yellow-diamond-gala-parure-suite.jpg',
+    '/editorial-looks/baroque-pearl-drop-diamond-flora-model.jpg',
   ];
 
   const usedFallback = combinedItems.length === 0 && pillarFilter === 'all';

@@ -1,14 +1,22 @@
 'use client';
 
 import React, { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import { Sparkles, X, ShieldCheck, Copy, Check, ShoppingBag, ArrowUpRight, ArrowUpLeft } from 'lucide-react';
 import { useLuxury } from './ThemeProvider';
 
 export function VipConciergeModal() {
+  const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const { language } = useLuxury();
   const isAr = language === 'ar';
+
+  const hideFloatingTrigger =
+    pathname?.startsWith('/magazine') ||
+    ['/fashion', '/beauty', '/shopping', '/celebrity', '/culture', '/wedding'].includes(pathname || '');
+
+  if (hideFloatingTrigger) return null;
 
   const copyCode = () => {
     navigator.clipboard.writeText('OMNIA-VIP15');

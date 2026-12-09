@@ -106,7 +106,7 @@ export default async function MagazineArticlePortalPage({ params, searchParams }
     ),
     category: strParam(sp.c, matched?.category || 'Fashion & Culture'),
     author: strParam(sp.a, matched?.author || 'International Editorial Desk'),
-    thumbnail: strParam(sp.im, matched?.thumbnail || '/ai-models/omnia-runway-model.jpg'),
+    thumbnail: strParam(sp.im, matched?.thumbnail || '/omnia-luxury/couture-asscher-omega-collar-suite.jpg'),
   };
 
   const article = matched || fallbackArticle;

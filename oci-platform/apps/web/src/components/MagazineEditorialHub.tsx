@@ -403,7 +403,7 @@ export function MagazineEditorialHub() {
                   const target = e.currentTarget;
                   if (!target.dataset.fb) {
                     target.dataset.fb = '1';
-                    target.src = '/ai-models/omnia-runway-model.jpg';
+                    target.src = '/omnia-luxury/couture-asscher-omega-collar-suite.jpg';
                   }
                 }}
                 className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700"
@@ -439,7 +439,7 @@ export function MagazineEditorialHub() {
                           const target = e.currentTarget;
                           if (!target.dataset.fb) {
                             target.dataset.fb = '1';
-                            target.src = '/ai-models/omnia-bridal-model.jpg';
+                            target.src = '/omnia-luxury/royal-vintage-car-bride-pearl-choker.jpg';
                           }
                         }}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -547,7 +547,7 @@ export function MagazineEditorialHub() {
                       const target = e.currentTarget;
                       if (!target.dataset.fb) {
                         target.dataset.fb = '1';
-                        target.src = '/ai-models/omnia-beauty-model.jpg';
+                        target.src = '/omnia-luxury/couture-pink-sapphire-collar-look2.jpg';
                       }
                     }}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import {
@@ -64,6 +64,53 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
   const { language, currency } = useLuxury();
   const isAr = language === 'ar';
   const [copied, setCopied] = useState(false);
+  const [arFields, setArFields] = useState<{
+    title: string;
+    excerpt: string;
+    publisher: string;
+    category: string;
+    date: string;
+  } | null>(null);
+
+  useEffect(() => {
+    if (!isAr) {
+      setArFields(null);
+      return;
+    }
+    let cancelled = false;
+    fetch('/api/translate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        texts: [article.title, article.excerpt],
+        publisher: article.publisher,
+        category: article.category,
+        date: article.publishedDisplay,
+      }),
+    })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!cancelled && data?.success && Array.isArray(data.translated)) {
+          setArFields({
+            title: data.translated[0] || article.title,
+            excerpt: data.translated[1] || article.excerpt,
+            publisher: data.publisher || article.publisher,
+            category: data.category || article.category,
+            date: data.date || article.publishedDisplay,
+          });
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [isAr, article.title, article.excerpt, article.publisher, article.category, article.publishedDisplay]);
+
+  const dispTitle = isAr && arFields ? arFields.title : article.title;
+  const dispExcerpt = isAr && arFields ? arFields.excerpt : article.excerpt;
+  const dispPublisher = isAr && arFields ? arFields.publisher : article.publisher;
+  const dispCategory = isAr && arFields ? arFields.category : article.category;
+  const dispDate = isAr && arFields ? arFields.date : article.publishedDisplay;
 
   const mult = currency === 'SAR' ? 1.02 : 1;
   const currLabel = currency === 'SAR' ? (isAr ? 'ر.س' : 'SAR') : (isAr ? 'د.إ' : 'AED');
@@ -104,10 +151,16 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-[10px] font-mono">
           <div className="flex items-center gap-2">
             <span className="px-2 py-0.5 bg-gold text-black font-extrabold uppercase tracking-wider">
-              {article.channelType === 'news-channel' ? 'GLOBAL NEWS DESK' : 'MAGAZINE FEATURE'}
+              {article.channelType === 'news-channel'
+                ? isAr
+                  ? 'مكتب الأخبار العالمية'
+                  : 'GLOBAL NEWS DESK'
+                : isAr
+                ? 'تقرير المجلة'
+                : 'MAGAZINE FEATURE'}
             </span>
             <span className="text-neutral-300">
-              {article.publisher} • {article.publishedDisplay}
+              {dispPublisher} • {dispDate}
             </span>
           </div>
           <a
@@ -116,7 +169,11 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
             rel="noopener noreferrer"
             className="text-gold hover:underline font-bold flex items-center gap-1"
           >
-            <span>SPONSORED PARTNER: OMNIASTORES.COM (VIP CODE: OMNIA-VIP15)</span>
+            <span>
+              {isAr
+                ? 'الشريك الرسمي: OMNIASTORES.COM (كود VIP: OMNIA-VIP15)'
+                : 'SPONSORED PARTNER: OMNIASTORES.COM (VIP CODE: OMNIA-VIP15)'}
+            </span>
             <ArrowUpRight className="w-3 h-3" />
           </a>
         </div>
@@ -134,32 +191,34 @@ export function PortalArticleReader({ article, relatedArticles }: PortalArticleR
             {isAr ? 'المجلة والأخبار العالمية' : 'Magazine & News Wire'}
           </Link>
           <ChevronRight className="w-3 h-3 rtl:rotate-180 text-gold" />
-          <span className="text-[#8B6508] dark:text-gold font-bold uppercase">{article.category}</span>
+          <span className="text-[#8B6508] dark:text-gold font-bold uppercase">{dispCategory}</span>
         </nav>
 
         {/* Vogue-Style Official Article Header (Centered Typography) */}
         <header className="max-w-4xl mx-auto text-center space-y-5 pb-8 border-b border-neutral-200 dark:border-gold/25">
           <div className="flex flex-wrap items-center justify-center gap-2 text-[11px] font-mono uppercase tracking-[0.22em] font-bold">
             <span className="px-2.5 py-0.5 bg-neutral-950 text-white dark:bg-gold dark:text-black">
-              {article.publisher}
+              {dispPublisher}
             </span>
-            <span className="text-[#8B6508] dark:text-gold">{article.category}</span>
+            <span className="text-[#8B6508] dark:text-gold">{dispCategory}</span>
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-normal tracking-tight leading-[1.12] text-neutral-950 dark:text-white break-words">
-            {article.title}
+            {dispTitle}
           </h1>
 
           <p className="text-base sm:text-xl text-neutral-600 dark:text-neutral-300 font-serif leading-relaxed max-w-3xl mx-auto">
-            {article.excerpt}
+            {dispExcerpt}
           </p>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4 text-xs font-mono uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
-            <span className="font-bold text-neutral-900 dark:text-gold">BY {article.author}</span>
+            <span className="font-bold text-neutral-900 dark:text-gold">
+              {isAr ? `بقلم ${article.author}` : `BY ${article.author}`}
+            </span>
             <span>•</span>
             <time dateTime={article.publishedAt} className="inline-flex items-center gap-1.5 text-neutral-800 dark:text-neutral-200 font-semibold">
               <Calendar className="w-3.5 h-3.5 text-gold" />
-              <span>{article.publishedDisplay}</span>
+              <span>{dispDate}</span>
             </time>
             <span>•</span>
             <span className="inline-flex items-center gap-1">

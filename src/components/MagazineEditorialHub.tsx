@@ -106,13 +106,14 @@ export function MagazineEditorialHub() {
   const [liveMode, setLiveMode] = useState<string>('live-rss-syndication');
   const [readerLocal, setReaderLocal] = useState<MagazineFeatureStory | null>(null);
 
-  const fetchLiveWire = useCallback(async (sourceSlug: string, pillarSlug: string, chanType: string) => {
+  const fetchLiveWire = useCallback(async (sourceSlug: string, pillarSlug: string, chanType: string, arabic: boolean) => {
     setLiveLoading(true);
     try {
       const qs = new URLSearchParams({
         source: sourceSlug,
         pillar: pillarSlug,
         type: chanType,
+        lang: arabic ? 'ar' : 'en',
       });
       const res = await fetch(`/api/magazine/latest?${qs.toString()}`);
       if (res.ok) {
@@ -131,8 +132,8 @@ export function MagazineEditorialHub() {
 
   useEffect(() => {
     setShowAllFeed(false);
-    fetchLiveWire(selectedPublisher, activeSection, channelFilter);
-  }, [selectedPublisher, activeSection, channelFilter, fetchLiveWire]);
+    fetchLiveWire(selectedPublisher, activeSection, channelFilter, isAr);
+  }, [selectedPublisher, activeSection, channelFilter, isAr, fetchLiveWire]);
 
   const mult = currency === 'SAR' ? 1.02 : 1;
   const currLabel = currency === 'SAR' ? (isAr ? 'ر.س' : 'SAR') : (isAr ? 'د.إ' : 'AED');
@@ -304,7 +305,7 @@ export function MagazineEditorialHub() {
                         : 'bg-white dark:bg-transparent text-neutral-700 dark:text-neutral-300 border-neutral-200 dark:border-white/15 hover:border-gold'
                     }`}
                   >
-                    {pub.label}
+                    {pub.slug === 'all' && isAr ? 'كافة المصادر (25)' : pub.label}
                   </button>
                 );
               })}
@@ -366,7 +367,7 @@ export function MagazineEditorialHub() {
               </p>
 
               <div className="pt-1 text-[11px] font-mono uppercase tracking-[0.16em] text-neutral-500 dark:text-neutral-400">
-                <span>BY {leadLive.author.toUpperCase()}</span>
+                <span>{isAr ? `بقلم ${leadLive.author}` : `BY ${leadLive.author.toUpperCase()}`}</span>
                 <span className="mx-2">•</span>
                 <span className="text-neutral-900 dark:text-gold font-bold">{leadLive.publishedDisplay}</span>
               </div>
@@ -571,7 +572,7 @@ export function MagazineEditorialHub() {
                       {story.title}
                     </h4>
                     <div className="pt-1 flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.14em] text-neutral-300">
-                      <span className="truncate max-w-[190px]">BY {story.author}</span>
+                      <span className="truncate max-w-[190px]">{isAr ? `بقلم ${story.author}` : `BY ${story.author}`}</span>
                       <span className="text-gold font-bold flex items-center gap-0.5 shrink-0">
                         <span>{isAr ? 'اقرأ هنا' : 'READ HERE'}</span>
                         <ArrowUpRight className="w-3 h-3" />

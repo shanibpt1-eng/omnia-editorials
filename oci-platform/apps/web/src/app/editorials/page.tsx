@@ -2257,67 +2257,67 @@ export default function GulfChronicleEditorialPortal() {
             <div className="lg:hidden flex flex-col items-center text-center space-y-3.5 sm:space-y-4 py-2 px-1">
               {/* Row 1: Crown & Journal Title with Gold Rules */}
               <div className="flex items-center justify-center gap-2 sm:gap-3 w-full max-w-md mx-auto">
-                <span className="h-[1.5px] w-8 sm:w-14 bg-gradient-to-r from-transparent via-gold to-gold/90 shrink-0" />
-                <span className="whitespace-nowrap text-[9px] sm:text-[11px] font-mono font-black tracking-[0.16em] sm:tracking-[0.22em] text-[#D4AF37] uppercase flex items-center gap-1.5 shrink-0 select-none">
-                  <Crown className="w-3.5 h-3.5 text-gold shrink-0" />
+                <span className="h-[1.5px] w-8 sm:w-14 bg-gradient-to-r from-transparent via-[#B8860B] dark:via-gold to-[#B8860B]/90 dark:to-gold/90 shrink-0" />
+                <span className="whitespace-nowrap text-[9px] sm:text-[11px] font-mono font-black tracking-[0.14em] sm:tracking-[0.22em] text-[#8B6508] dark:text-[#D4AF37] uppercase flex items-center gap-1.5 shrink-0 select-none">
+                  <Crown className="w-3.5 h-3.5 text-[#8B6508] dark:text-gold shrink-0" />
                   <span>{isAr ? 'الجريدة الخليجية المستقلة للمجوهرات الراقية' : 'THE INDEPENDENT GCC LUXURY JOURNAL'}</span>
                 </span>
-                <span className="h-[1.5px] w-8 sm:w-14 bg-gradient-to-l from-transparent via-gold to-gold/90 shrink-0" />
+                <span className="h-[1.5px] w-8 sm:w-14 bg-gradient-to-l from-transparent via-[#B8860B] dark:via-gold to-[#B8860B]/90 dark:to-gold/90 shrink-0" />
               </div>
 
-              {/* Row 2: Prestigious Broadsheet Masthead Title */}
+              {/* Row 2: Prestigious Broadsheet Masthead Title (High-Contrast Light & Dark) */}
               <h1 className="select-none leading-none my-1">
                 {isAr ? (
-                  <span className="text-3xl sm:text-4xl font-serif font-black bg-clip-text text-transparent bg-gradient-to-b from-[#FFFDF7] via-[#F9E8B8] to-[#D4AF37]">
+                  <span className="text-3xl sm:text-4xl font-serif font-black bg-clip-text text-transparent bg-gradient-to-b from-neutral-950 via-neutral-800 to-[#7A5908] dark:from-[#FFFDF7] dark:via-[#F9E8B8] dark:to-[#D4AF37]">
                     ذا فوغ نيوز • أخبار الموضة
                   </span>
                 ) : (
                   <span className="inline-flex items-baseline justify-center gap-2 sm:gap-3">
-                    <span className="text-sm sm:text-lg font-serif tracking-[0.28em] text-[#F3E5AB] font-medium opacity-90">THE</span>
-                    <span className="text-3xl sm:text-5xl font-serif font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-[#FFFDF7] via-[#F9E8B8] to-[#D4AF37] drop-shadow-sm">
+                    <span className="text-sm sm:text-lg font-serif tracking-[0.28em] text-neutral-800 dark:text-[#F3E5AB] font-semibold">THE</span>
+                    <span className="text-3xl sm:text-5xl font-serif font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-neutral-950 via-neutral-800 to-[#7A5908] dark:from-[#FFFDF7] dark:via-[#F9E8B8] dark:to-[#D4AF37] drop-shadow-sm">
                       VOGUE
                     </span>
-                    <span className="text-sm sm:text-lg font-serif tracking-[0.28em] text-[#F3E5AB] font-medium opacity-90">NEWS</span>
+                    <span className="text-sm sm:text-lg font-serif tracking-[0.28em] text-neutral-800 dark:text-[#F3E5AB] font-semibold">NEWS</span>
                   </span>
                 )}
               </h1>
 
               {/* Row 3: thevoguenews pill • Daily Broadsheet */}
-              <div className="flex items-center justify-center gap-2 text-[10px] sm:text-xs font-serif whitespace-nowrap overflow-x-auto scrollbar-none w-full px-1">
+              <div className="flex flex-wrap items-center justify-center gap-2 text-[10px] sm:text-xs font-serif w-full px-1">
                 <span className="px-2.5 py-1 rounded-lg bg-[#111622] border border-gold/40 text-[#D4AF37] font-mono font-bold text-[10px] sm:text-[11px] lowercase tracking-normal shadow-sm shrink-0">
                   thevoguenews
                 </span>
-                <span className="text-gold/50 text-xs shrink-0">•</span>
-                <span className="font-serif italic font-medium text-[10px] sm:text-xs text-[#E6CA65] tracking-wide shrink-0">
+                <span className="text-[#8B6508] dark:text-gold/50 text-xs shrink-0">•</span>
+                <span className="font-serif italic font-semibold text-[11px] sm:text-xs text-[#6B4E06] dark:text-[#E6CA65] tracking-wide">
                   {isAr ? 'صحيفة فوغ نيوز اليومية • قسم المجوهرات والمعايير' : 'Daily Broadsheet • High Jewellery & Assay Standards'}
                 </span>
               </div>
 
               {/* Row 4: Volume • Edition • Live Wire */}
-              <div className="flex items-center justify-center gap-2 text-[9.5px] sm:text-[10px] font-mono uppercase tracking-wider whitespace-nowrap overflow-x-auto scrollbar-none w-full px-1">
-                <span className="px-2.5 py-1.5 rounded-lg bg-[#111622] border border-neutral-700/80 text-neutral-300 font-bold shrink-0 shadow-sm">
+              <div className="flex flex-wrap items-center justify-center gap-2 text-[9.5px] sm:text-[10px] font-mono uppercase tracking-wider w-full px-1">
+                <span className="px-2.5 py-1.5 rounded-lg bg-[#111622] border border-neutral-700/80 text-white font-bold shrink-0 shadow-sm">
                   {isAr ? 'العدد ٣٤ • رقم ١٠' : 'VOL. XXXIV NO. 10'}
                 </span>
                 <span className="text-neutral-500 shrink-0">•</span>
-                <span className="font-serif text-neutral-300 tracking-[0.14em] shrink-0">
+                <span className="font-serif font-semibold text-neutral-800 dark:text-neutral-300 tracking-[0.14em] shrink-0">
                   {isAr ? 'طبعة الإمارات والخليج' : 'UAE & GCC EDITION'}
                 </span>
                 <span className="text-neutral-500 shrink-0">•</span>
-                <span className="inline-flex items-center gap-1.5 text-emerald-400 font-bold tracking-wider shrink-0">
+                <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400 font-bold tracking-wider shrink-0">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping shrink-0" />
                   <span>{isAr ? 'بث مباشر' : 'LIVE WIRE'}</span>
                 </span>
               </div>
 
               {/* Row 5: Wire Syndication Partners */}
-              <div className="flex items-center justify-center gap-1 sm:gap-2 pt-1 w-full overflow-x-auto scrollbar-none px-1">
-                <span className="text-[9px] sm:text-[10px] font-mono font-bold text-neutral-400 uppercase tracking-widest shrink-0 mr-0.5">
+              <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 pt-1 w-full px-1">
+                <span className="text-[9px] sm:text-[10px] font-mono font-bold text-neutral-700 dark:text-neutral-400 uppercase tracking-widest shrink-0 mr-0.5">
                   {isAr ? 'شراكة:' : 'WIRE:'}
                 </span>
                 {['GULF NEWS', 'KHALEEJ TIMES', 'VOGUE ARABIA', 'THE NATIONAL'].map((partner) => (
                   <span
                     key={partner}
-                    className="px-2 sm:px-2.5 py-1 rounded-lg bg-[#111622] border border-neutral-700/80 text-neutral-300 font-mono font-medium text-[8.5px] sm:text-[9.5px] tracking-wider whitespace-nowrap shadow-sm hover:border-gold hover:text-gold transition-colors shrink-0"
+                    className="px-2 sm:px-2.5 py-1 rounded-lg bg-[#111622] border border-neutral-700/80 text-neutral-200 font-mono font-medium text-[8.5px] sm:text-[9.5px] tracking-wider whitespace-nowrap shadow-sm hover:border-gold hover:text-gold transition-colors shrink-0"
                   >
                     {partner}
                   </span>
@@ -2325,7 +2325,7 @@ export default function GulfChronicleEditorialPortal() {
               </div>
 
               {/* Bottom Subtle Divider Line */}
-              <div className="w-full border-b border-neutral-800/80 dark:border-gold/15 pt-2" />
+              <div className="w-full border-b border-neutral-300 dark:border-gold/15 pt-2" />
             </div>
 
             {/* -------------------------------------------------------------
@@ -2580,7 +2580,7 @@ export default function GulfChronicleEditorialPortal() {
             - 100% Mobile Responsive & Desktop Edge-to-Edge Fluidity
         ========================================================================== */}
         <section className="w-full max-w-[1780px] mx-auto px-3 sm:px-6 lg:px-8 pt-6 pb-6">
-          <div className="relative rounded-2xl sm:rounded-3xl border-2 border-gold/40 bg-[radial-gradient(ellipse_100%_80%_at_50%_-20%,rgba(212,175,55,0.18),transparent_80%),linear-gradient(to_bottom,#0F131D,#090B10)] p-4 sm:p-7 lg:p-9 shadow-[0_20px_60px_rgba(0,0,0,0.85)] overflow-hidden">
+          <div className="dark-surface relative rounded-2xl sm:rounded-3xl border-2 border-gold/40 bg-[radial-gradient(ellipse_100%_80%_at_50%_-20%,rgba(212,175,55,0.18),transparent_80%),linear-gradient(to_bottom,#0F131D,#090B10)] p-4 sm:p-7 lg:p-9 shadow-[0_20px_60px_rgba(0,0,0,0.85)] overflow-hidden">
             
             {/* Ambient Background Gold Sheen */}
             <div className="absolute top-0 right-1/4 w-80 h-80 bg-gold/10 rounded-full blur-[100px] pointer-events-none" />
@@ -2759,14 +2759,14 @@ export default function GulfChronicleEditorialPortal() {
                 {/* Dossier 1: Bridal Sovereignty */}
                 <div className="group rounded-2xl overflow-hidden border border-gold/30 bg-neutral-900/90 shadow-xl flex flex-col justify-between hover:border-gold hover:shadow-[0_0_25px_rgba(212,175,55,0.35)] transition-all transform hover:-translate-y-1">
                   <div>
-                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-black">
+                    <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden bg-black">
                       <Image
                         src="/editorial-looks/crimson-teardrop-ruby-suite.jpg"
                         alt="Royal Bridal Demi-Fine Jewellery Suite"
                         fill
                         unoptimized
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                        className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                       />
                       <span className="absolute top-2 left-2 rtl:left-auto rtl:right-2 px-2 py-0.5 rounded bg-black/85 border border-gold/40 text-gold text-[9px] font-mono font-bold backdrop-blur-md">
                         {isAr ? 'ملف العرائس 2026' : 'BRIDAL SOVEREIGNTY'}
@@ -2807,14 +2807,14 @@ export default function GulfChronicleEditorialPortal() {
                 {/* Dossier 2: Statement Chokers */}
                 <div className="group rounded-2xl overflow-hidden border border-gold/30 bg-neutral-900/90 shadow-xl flex flex-col justify-between hover:border-gold hover:shadow-[0_0_25px_rgba(212,175,55,0.35)] transition-all transform hover:-translate-y-1">
                   <div>
-                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-black">
+                    <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden bg-black">
                       <Image
                         src="/editorial-looks/ruby-gala-marquise-diamond-suite.jpg"
                         alt="The Statement Choker and the Modern Neckline"
                         fill
                         unoptimized
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                        className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                       />
                       <span className="absolute top-2 left-2 rtl:left-auto rtl:right-2 px-2 py-0.5 rounded bg-black/85 border border-gold/40 text-gold text-[9px] font-mono font-bold backdrop-blur-md">
                         {isAr ? 'أطواق الشوكار' : 'CHOKER SPOTLIGHT'}
@@ -2855,14 +2855,14 @@ export default function GulfChronicleEditorialPortal() {
                 {/* Dossier 3: Freshwater Pearls */}
                 <div className="group rounded-2xl overflow-hidden border border-gold/30 bg-neutral-900/90 shadow-xl flex flex-col justify-between hover:border-gold hover:shadow-[0_0_25px_rgba(212,175,55,0.35)] transition-all transform hover:-translate-y-1">
                   <div>
-                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-black">
+                    <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden bg-black">
                       <Image
                         src="/editorial-looks/baroque-pearl-cascade.jpg"
                         alt="Baroque Pearl Cascades"
                         fill
                         unoptimized
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                        className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                       />
                       <span className="absolute top-2 left-2 rtl:left-auto rtl:right-2 px-2 py-0.5 rounded bg-black/85 border border-gold/40 text-gold text-[9px] font-mono font-bold backdrop-blur-md">
                         {isAr ? 'لؤلؤ طبيعي' : 'HERITAGE PEARLS'}
@@ -2903,14 +2903,14 @@ export default function GulfChronicleEditorialPortal() {
                 {/* Dossier 4: Canary Diamond Solitaires */}
                 <div className="group rounded-2xl overflow-hidden border border-gold/30 bg-neutral-900/90 shadow-xl flex flex-col justify-between hover:border-gold hover:shadow-[0_0_25px_rgba(212,175,55,0.35)] transition-all transform hover:-translate-y-1">
                   <div>
-                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-black">
+                    <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden bg-black">
                       <Image
                         src="/editorial-looks/canary-butterfly-pendant-model.jpg"
                         alt="Canary Yellow Solitaire Suite"
                         fill
                         unoptimized
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                        className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                       />
                       <span className="absolute top-2 left-2 rtl:left-auto rtl:right-2 px-2 py-0.5 rounded bg-black/85 border border-gold/40 text-gold text-[9px] font-mono font-bold backdrop-blur-md">
                         {isAr ? 'ياقوت أصفر كناري' : 'CANARY RADIANT'}

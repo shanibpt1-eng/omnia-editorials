@@ -281,7 +281,7 @@ export function HeroSlider() {
     <section
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      className="relative w-full bg-[#07090E] border-b border-[#B8860B]/25 dark:border-gold/25 overflow-hidden flex flex-col group select-none"
+      className="dark-surface relative w-full bg-[#07090E] border-b border-[#B8860B]/25 dark:border-gold/25 overflow-hidden flex flex-col group select-none"
     >
       {/* =========================================================================
           0. MOBILE TOP ANNOUNCEMENT & PROMO STRIP (Sleek, Unobtrusive)
@@ -314,7 +314,7 @@ export function HeroSlider() {
         onTouchStart={handleTouchStart}
         onTouchMove={handleTouchMove}
         onTouchEnd={handleTouchEnd}
-        className="relative w-full aspect-[16/9] max-h-[82vh] overflow-hidden bg-[#07090E] flex items-center justify-center cursor-grab active:cursor-grabbing"
+        className="relative w-full aspect-[4/3] sm:aspect-[16/9] max-h-[82vh] overflow-hidden bg-[#07090E] flex items-center justify-center cursor-grab active:cursor-grabbing"
       >
         {slides.map((s, idx) => {
           const isCurrent = idx === current;
@@ -348,7 +348,7 @@ export function HeroSlider() {
                     priority={idx <= 2}
                     unoptimized
                     sizes="100vw"
-                    className="object-cover object-center"
+                    className="object-cover object-top sm:object-center"
                   />
                 </div>
               )}

@@ -58,12 +58,12 @@ export function TrendingGrid({ initialArticles }: { initialArticles?: EditorialA
               className="group flex flex-col rounded-2xl overflow-hidden glass-panel border border-neutral-200 dark:border-gold/20 hover:border-[#B8860B]/50 dark:hover:border-gold/50 transition-all duration-300 shadow-md dark:shadow-xl hover:shadow-lg dark:hover:shadow-[0_10px_30px_rgba(212,175,55,0.15)] bg-white dark:bg-[#111520]/90"
             >
               {/* Cover Image Container */}
-              <div className="relative h-56 w-full overflow-hidden bg-black">
+              <div className="relative h-60 sm:h-56 w-full overflow-hidden bg-black">
                 <Image
                   src={art.coverImage}
                   alt={art.title}
                   fill
-                  className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
 
